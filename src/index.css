@@ -4,20 +4,20 @@
   --spacing-18: 4.5rem;
   --spacing-30: 7.5rem;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  --color-nova-50: #eef6ff;
-  --color-nova-100: #d9ebff;
-  --color-nova-200: #bcdcff;
-  --color-nova-300: #8ec6ff;
-  --color-nova-400: #59a5ff;
-  --color-nova-500: #3382fb;
-  --color-nova-600: #1d61f0;
-  --color-nova-700: #164cdc;
-  --color-nova-800: #183fb2;
-  --color-nova-900: #0e2a72;
-  --color-nova-950: #0a1b47;
-  --color-mint-400: #34e3b0;
-  --color-mint-500: #10c894;
-  --color-mint-600: #069f77;
+  --color-nova-50: #e8eef5;
+  --color-nova-100: #cddce9;
+  --color-nova-200: #a3bfd6;
+  --color-nova-300: #6f97bc;
+  --color-nova-400: #3d6f9e;
+  --color-nova-500: #1f4d7a;
+  --color-nova-600: #0C2440;
+  --color-nova-700: #0a1e35;
+  --color-nova-800: #08182b;
+  --color-nova-900: #061222;
+  --color-nova-950: #040d1a;
+  --color-mint-400: #33c4a8;
+  --color-mint-500: #00B494;
+  --color-mint-600: #009278;
 }
 
 html {

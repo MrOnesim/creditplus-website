@@ -345,7 +345,7 @@ export default function Apply() {
           <meta property="og:url" content="https://creditplus.example/demande" />
           <meta property="og:locale" content={countryInfo.locale} />
         </Helmet>
-        <div className="mx-auto grid max-w-4xl gap-6 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_30px_80px_-40px_rgba(14,42,114,0.5)] md:grid-cols-2">
+        <div className="mx-auto grid max-w-4xl gap-6 overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_30px_80px_-40px_rgba(12,36,64,0.5)] md:grid-cols-2">
           <img
             src={photos.signing}
             alt={pt(lang, "apply.altSigned")}

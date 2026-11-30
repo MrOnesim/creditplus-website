@@ -15,11 +15,11 @@ const linkHrefs = [
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <a href="index.html" className="flex items-center gap-2.5">
-      <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-nova-500 to-nova-800 shadow-lg shadow-nova-600/25">
-        <span className="text-[15px] font-extrabold tracking-tight text-white">N</span>
+      <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-nova-600 to-mint-500 shadow-lg shadow-nova-600/25">
+        <span className="text-[15px] font-extrabold tracking-tight text-white">C</span>
       </span>
       <span className={`text-lg font-extrabold tracking-tight ${light ? "text-white" : "text-nova-950"}`}>
-        Prêt<span className="text-mint-500">Nova</span>
+        Credit<span className="text-mint-500">Plus</span>
       </span>
     </a>
   );

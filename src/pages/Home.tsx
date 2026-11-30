@@ -271,7 +271,7 @@ export default function Home() {
             return (
               <article
                 key={f.titleKey}
-                className="reveal group rounded-3xl border border-slate-200/80 bg-white p-7 transition hover:-translate-y-1 hover:border-nova-200 hover:shadow-[0_28px_60px_-32px_rgba(14,42,114,0.4)]"
+                className="reveal group rounded-3xl border border-slate-200/80 bg-white p-7 transition hover:-translate-y-1 hover:border-nova-200 hover:shadow-[0_28px_60px_-32px_rgba(12,36,64,0.4)]"
                 style={{ animationDelay: `${i * 70}ms` }}
               >
                 <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-nova-50 text-nova-600 transition group-hover:bg-nova-600 group-hover:text-white">

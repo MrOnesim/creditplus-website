@@ -210,7 +210,7 @@ export default function Simulator({
 
       <div className="mt-6 grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
         {/* LEFT — controls */}
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_24px_70px_-40px_rgba(14,42,114,0.5)] sm:p-8">
+        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-[0_24px_70px_-40px_rgba(12,36,64,0.5)] sm:p-8">
           <p className="text-sm font-bold text-nova-950">{pt(lang, "sim.objective")}</p>
           <div className="mt-3.5 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
             {purposeList.map((p) => {
@@ -337,7 +337,7 @@ export default function Simulator({
 
         {/* RIGHT — résultat */}
         <div className="flex flex-col gap-4">
-          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_24px_70px_-40px_rgba(14,42,114,0.5)]">
+          <div className="overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-[0_24px_70px_-40px_rgba(12,36,64,0.5)]">
             <div className="flex items-center gap-2 bg-gradient-to-r from-amber-400 to-amber-300 px-5 py-2.5">
               <p className="text-[11px] font-extrabold tracking-wider text-amber-900 uppercase">
                 {pt(lang, "sim.promo")}
