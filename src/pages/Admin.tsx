@@ -210,6 +210,15 @@ export default function Admin() {
     }
   }, [token, apps]);
 
+  // Close modal on Escape
+  useEffect(() => {
+    const handler = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelected(null);
+    };
+    window.addEventListener("keydown", handler);
+    return () => window.removeEventListener("keydown", handler);
+  }, []);
+
   // ---- Login screen ----
   if (!token) {
     return (
@@ -476,7 +485,16 @@ export default function Admin() {
             {detailLoading && <p className="text-center text-slate-400">Cargando…</p>}
             <div className="flex items-start justify-between gap-4 border-b border-slate-100 pb-4">
               <div>
-                <p className="font-mono text-xl font-extrabold tracking-wider text-nova-800">{selected.ref_number}</p>
+                <div className="flex items-center gap-2">
+                  <p className="font-mono text-xl font-extrabold tracking-wider text-nova-800">{selected.ref_number}</p>
+                  <button
+                    onClick={() => { navigator.clipboard.writeText(selected.ref_number); }}
+                    className="rounded-lg p-1.5 text-slate-400 transition hover:bg-slate-100 hover:text-nova-600"
+                    title="Copiar referencia"
+                  >
+                    <svg className="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+                  </button>
+                </div>
                 <p className="text-sm text-slate-500">{new Date(selected.created_at).toLocaleString("es-SV")}</p>
               </div>
               <div className="flex items-center gap-2">
