@@ -48,6 +48,11 @@ export default function Footer() {
             <p className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-mint-400" /> {ADDRESS}
             </p>
+            <p className="pt-1">
+              <a href="admin.html" className="text-xs text-slate-500 transition hover:text-mint-400">
+                Espace admin
+              </a>
+            </p>
           </div>
         </div>
 

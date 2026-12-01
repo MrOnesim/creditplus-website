@@ -34,6 +34,7 @@ export default defineConfig({
         "comment-ca-marche": path.resolve(__dirname, "comment-ca-marche.html"),
         "avis": path.resolve(__dirname, "avis.html"),
         "faq": path.resolve(__dirname, "faq.html"),
+        "admin": path.resolve(__dirname, "admin.html"),
       },
     },
   },

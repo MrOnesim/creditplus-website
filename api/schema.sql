@@ -29,6 +29,7 @@ CREATE TABLE IF NOT EXISTS applications (
   iban TEXT,
   consent BOOLEAN NOT NULL DEFAULT FALSE,
   marketing BOOLEAN NOT NULL DEFAULT FALSE,
+  admin_notes TEXT,
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
@@ -43,4 +44,15 @@ CREATE TABLE IF NOT EXISTS documents (
   created_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 
+CREATE TABLE IF NOT EXISTS uploads (
+  id TEXT PRIMARY KEY,
+  file_data BYTEA NOT NULL,
+  mime TEXT NOT NULL,
+  size INTEGER NOT NULL,
+  name TEXT NOT NULL,
+  created_at TIMESTAMPTZ NOT NULL DEFAULT now()
+);
+
 CREATE INDEX IF NOT EXISTS idx_documents_application ON documents(application_id);
+CREATE INDEX IF NOT EXISTS idx_applications_created_at ON applications(created_at DESC);
+CREATE INDEX IF NOT EXISTS idx_applications_status ON applications(status);
