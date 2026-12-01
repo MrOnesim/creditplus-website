@@ -81,6 +81,7 @@ export const faqs = [
   { qKey: "q4", aKey: "a4" },
   { qKey: "q5", aKey: "a5" },
   { qKey: "q6", aKey: "a6" },
+  { qKey: "q7", aKey: "a7" },
 ];
 
 export const personalPurposes = [

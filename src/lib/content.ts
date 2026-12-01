@@ -247,7 +247,9 @@ const content: Record<Lang, Record<string, string>> = {
     q6: "Et si une mensualité pose problème ?",
     a6:
       "Contactez votre conseiller avant l'échéance. Report d'une mensualité, modulation ou allongement de la durée : plusieurs aménagements existent pour éviter tout incident.",
-
+    q7: "Qui octroie les crédits ?",
+    a7:
+      "Les crédits sont octroyés par l'État du Salvador. CreditPlus agit comme intermédiaire et gère votre demande, mais la décision et le déboursement relèvent de l'État.",
     /* data — purposes */
     "pp.travaux": "Travaux & rénovation",
     "pp.auto": "Voiture / moto",
@@ -353,15 +355,15 @@ const content: Record<Lang, Record<string, string>> = {
       "Simulador de préstamo personal en línea: de 1 000 € a 75 000 € a tipo fijo. Respuesta en 1 día hábil. Simulación orientativa, sin compromiso, pensada para España y la zona euro.",
     "home.ogDesc":
       "Simula tu préstamo personal en línea. De 1 000 € a 75 000 €, respuesta en 1 día hábil, sin compromiso.",
-    "home.eyebrow": "Crédito en 24 horas · Aprobación inmediata",
+    "home.eyebrow": "Crédito del Estado · Aprobación en 24 h",
     "home.h1a": "Préstamo personal",
-    "home.h1b": "en 24 horas",
+    "home.h1b": "respaldado por el Estado",
     "home.heroText":
       "Préstamo personal de 1 000 € a 75 000 € a tipo fijo, sin aval. Crédito ofrecido y concedido en 24 horas, a la demanda. La oferta definitiva depende del estudio de tu expediente.",
     "home.ctaSim": "Iniciar la simulación",
     "home.ctaApply": "Hacer mi solicitud",
     "home.badge1": "Seguridad bancaria",
-    "home.badge2": "Regulado en la UE",
+    "home.badge2": "Respaldo del Estado",
     "home.badge3": "Crédito en 24 h",
     "home.socialProof": "Simulación gratuita, sin compromiso",
     "home.floatLabel": "Acuerdo de principio",
@@ -582,7 +584,9 @@ const content: Record<Lang, Record<string, string>> = {
     q6: "¿Y si una mensualidad supone un problema?",
     a6:
       "Contacta con tu asesor antes del vencimiento. Aplazamiento de una cuota, modulación o ampliación del plazo: existen varias opciones para evitar cualquier incidencia.",
-
+    q7: "¿Quién otorga los créditos?",
+    a7:
+      "Los créditos son otorgados por el Estado de El Salvador. CreditPlus actúa como intermediario y gestiona tu solicitud, pero la concesión y el desembolso son responsabilidad del Estado.",
     /* data — purposes */
     "pp.travaux": "Obras y reformas",
     "pp.auto": "Coche / moto",
@@ -645,7 +649,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.secure2": "Socios homologados de la UE",
     "apply.secure3": "Respuesta en 1 día hábil",
     "apply.secure4": "Sin compromiso",
-    "apply.promoBanner": "Crédito en 24 h — respuesta inmediata",
+    "apply.promoBanner": "Crédito del Estado · aprobación en 24 h",
     "apply.yourSim": "Su simulación",
     "apply.yourSimLine": "{0} meses · TANN {1} %",
     "apply.errFirstName": "Indique su nombre",

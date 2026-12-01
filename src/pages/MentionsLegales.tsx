@@ -22,8 +22,9 @@ export default function MentionsLegales() {
             <h2 className="text-lg font-bold text-nova-950">Editor</h2>
             <p className="mt-3">
               El sitio <strong>{SITE_HOST}</strong> es operado por CreditPlus, plataforma de simulación e
-              intermediación en crédito al consumo. No somos un banco ni concedemos el préstamo por cuenta
-              propia: las ofertas definitivas las emiten entidades de crédito.
+              intermediación en crédito al consumo. Los créditos son otorgados por el Estado de El Salvador:
+              CreditPlus actúa como intermediario y gestiona tu solicitud, pero la concesión y el desembolso
+              son responsabilidad del Estado. No somos un banco ni concedemos el préstamo por cuenta propia.
             </p>
             <ul className="mt-3 space-y-1">
               <li>Atención al cliente: {ADDRESS}</li>

@@ -173,6 +173,29 @@ export default function Home() {
         </div>
       </section>
 
+      {/* STATE BACKING BANNER */}
+      <section className="px-5 py-8 sm:px-8">
+        <div className="mx-auto w-full max-w-6xl">
+          <div className="flex flex-col items-center gap-4 rounded-3xl bg-gradient-to-r from-nova-600 to-nova-800 px-6 py-8 text-center text-white shadow-xl shadow-nova-900/20 sm:flex-row sm:justify-between sm:text-left">
+            <div className="flex items-center gap-4">
+              <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-white/15 backdrop-blur">
+                <Landmark className="h-7 w-7 text-mint-400" />
+              </span>
+              <div>
+                <p className="text-lg font-extrabold tracking-tight">Créditos otorgados por el Estado</p>
+                <p className="text-sm text-white/80">Préstamos personales respaldados por el Estado de El Salvador. Aprobación en 24 horas.</p>
+              </div>
+            </div>
+            <a
+              href="#simulateur"
+              className="inline-flex shrink-0 items-center gap-2 rounded-full bg-mint-500 px-6 py-3 text-sm font-bold text-nova-950 transition hover:bg-mint-400"
+            >
+              Solicitar ahora <ArrowRight className="h-4 w-4" />
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* SIMULATOR */}
       <section className="px-5 py-16 sm:px-8 lg:py-20">
         <div className="mx-auto w-full max-w-6xl">
