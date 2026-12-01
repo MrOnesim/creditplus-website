@@ -4,6 +4,11 @@
   --spacing-18: 4.5rem;
   --spacing-30: 7.5rem;
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "DM Serif Display", ui-serif, Georgia, serif;
+  --color-cream: #faf7f2;
+  --color-cream-100: #f5f0e8;
+  --color-warm-100: #fde8d8;
+  --color-warm-500: #e8793a;
   --color-nova-50: #e8eef5;
   --color-nova-100: #cddce9;
   --color-nova-200: #a3bfd6;
@@ -27,6 +32,11 @@ html {
 body {
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
+  background-color: var(--color-cream);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
 }
 
 @keyframes floaty {

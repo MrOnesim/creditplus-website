@@ -237,7 +237,7 @@ export default function Simulator({
           <div className="mt-8">
             <div className="flex flex-wrap items-end justify-between gap-2">
               <label className="text-sm font-bold text-nova-950">{pt(lang, "sim.amountLabel")}</label>
-              <span className="text-3xl font-extrabold tracking-tight text-nova-700">{euro(amount, 0)}</span>
+              <span className="text-3xl font-serif tracking-tight text-nova-700">{euro(amount, 0)}</span>
             </div>
             <p className="mt-1 text-xs text-slate-500">{pt(lang, "sim.amountRange")}</p>
             <div className="mt-4">
@@ -268,7 +268,7 @@ export default function Simulator({
           <div className="mt-8">
             <div className="flex items-end justify-between gap-2">
               <label className="text-sm font-bold text-nova-950">{pt(lang, "sim.durationLabel")}</label>
-              <span className="text-3xl font-extrabold tracking-tight text-nova-700">
+              <span className="text-3xl font-serif tracking-tight text-nova-700">
                 {months} {pt(lang, "sim.monthsUnit")}
               </span>
             </div>

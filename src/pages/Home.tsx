@@ -84,112 +84,91 @@ export default function Home() {
         })}</script>
       </Helmet>
 
-      {/* HERO */}
-      <section id="inicio" className="relative overflow-hidden pt-30 pb-16 lg:pt-36">
-        <div
-          className="absolute inset-0 -z-10 bg-gradient-to-b from-nova-50/95 via-white/90 to-white"
-          style={{ backgroundImage: `url(${photos.heroBg})`, backgroundSize: "cover", backgroundPosition: "center", backgroundBlendMode: "overlay" }}
-        />
-        <div className="absolute -top-40 -right-32 -z-10 h-[520px] w-[520px] rounded-full bg-nova-300/30 blur-3xl" />
-        <div className="absolute top-52 -left-40 -z-10 h-[420px] w-[420px] rounded-full bg-mint-400/20 blur-3xl" />
-        <img src={photos.moneyHand} alt="" aria-hidden className="pointer-events-none absolute right-8 bottom-8 -z-10 h-28 w-auto select-none opacity-10 lg:right-16" />
+      {/* HERO — full-bleed warm style */}
+      <section id="inicio" className="relative overflow-hidden">
+        <div className="relative h-[88vh] min-h-[640px] w-full">
+          <img
+            src={photos.heroWoman}
+            alt={pt(lang, "home.altHeroWoman")}
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-nova-950/85 via-nova-950/55 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-nova-950/60 via-transparent to-transparent" />
 
-        <div className="mx-auto grid w-full max-w-6xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-[1.05fr_0.95fr]">
-          <div>
-            <h1 className="mt-6 text-4xl leading-[1.05] font-extrabold tracking-tight text-nova-950 sm:text-5xl lg:text-6xl">
-              {pt(lang, "home.h1a")}{" "}
-              <span className="bg-gradient-to-r from-nova-600 to-mint-500 bg-clip-text text-transparent">
-                {pt(lang, "home.h1b")}
+          <div className="relative mx-auto flex h-full w-full max-w-6xl items-center px-5 sm:px-8">
+            <div className="max-w-2xl text-white">
+              <span className="inline-flex items-center gap-2 rounded-full bg-mint-500/20 px-4 py-1.5 text-xs font-bold tracking-wider text-mint-300 uppercase backdrop-blur">
+                <span className="h-1.5 w-1.5 rounded-full bg-mint-400" /> {pt(lang, "home.eyebrow")}
               </span>
-            </h1>
-            <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-600">
-              {pt(lang, "home.heroText")}
-            </p>
+              <h1 className="font-serif mt-6 text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
+                {pt(lang, "home.h1a")}{" "}
+                <span className="text-mint-400">{pt(lang, "home.h1b")}</span>
+              </h1>
+              <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
+                {pt(lang, "home.heroText")}
+              </p>
 
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <a
-                href="#simulateur"
-                className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-nova-600 px-7 py-4 text-base font-bold text-white shadow-xl shadow-nova-600/30 transition hover:-translate-y-0.5 hover:bg-nova-700"
-              >
-                {pt(lang, "home.ctaSim")}
-                <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
-              </a>
-              <button
-                onClick={() => goApply()}
-                className="inline-flex items-center justify-center gap-2 rounded-2xl border-2 border-nova-100 bg-white px-7 py-4 text-base font-bold text-nova-800 transition hover:border-nova-300 hover:bg-nova-50"
-              >
-                {pt(lang, "home.ctaApply")}
-              </button>
-            </div>
-
-            <div className="mt-9 flex flex-wrap gap-x-7 gap-y-3">
-              {[
-                [ShieldCheck, pt(lang, "home.badge1")],
-                [Landmark, pt(lang, "home.badge2")],
-                [Clock3, pt(lang, "home.badge3")],
-              ].map(([Icon, label]) => {
-                const I = Icon as typeof Clock3;
-                return (
-                  <span
-                    key={label as string}
-                    className="flex items-center gap-2 text-sm font-semibold text-slate-700"
-                  >
-                    <I className="h-[18px] w-[18px] shrink-0 text-mint-500" />
-                    {label as string}
-                  </span>
-                );
-              })}
-            </div>
-
-            <div className="mt-9 flex items-center gap-4 rounded-2xl border border-slate-200/80 bg-white/70 p-4 backdrop-blur">
-              <div className="flex -space-x-3">
-                {testimonials.map((t) => (
-                  <span
-                    key={t.name}
-                    className={`flex h-10 w-10 items-center justify-center rounded-full border-2 border-white text-[11px] font-bold text-white ${t.color}`}
-                  >
-                    {t.initials}
-                  </span>
-                ))}
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="#simulateur"
+                  className="group inline-flex items-center justify-center gap-2 rounded-full bg-mint-500 px-8 py-4 text-base font-bold text-nova-950 shadow-xl shadow-mint-500/30 transition hover:-translate-y-0.5 hover:bg-mint-400"
+                >
+                  {pt(lang, "home.ctaSim")}
+                  <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
+                </a>
+                <button
+                  onClick={() => goApply()}
+                  className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-white/30 bg-white/10 px-8 py-4 text-base font-bold text-white backdrop-blur transition hover:bg-white/20"
+                >
+                  {pt(lang, "home.ctaApply")}
+                </button>
               </div>
-              <div>
-                <p className="text-sm font-bold text-nova-950">{pt(lang, "home.socialProof")}</p>
-                <p className="text-xs text-slate-500">{pt(lang, "rev.disclaimer")}</p>
+
+              <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+                {[
+                  [ShieldCheck, pt(lang, "home.badge1")],
+                  [Landmark, pt(lang, "home.badge2")],
+                  [Clock3, pt(lang, "home.badge3")],
+                ].map(([Icon, label]) => {
+                  const I = Icon as typeof Clock3;
+                  return (
+                    <span
+                      key={label as string}
+                      className="flex items-center gap-2 text-sm font-semibold text-white/90"
+                    >
+                      <I className="h-[18px] w-[18px] shrink-0 text-mint-400" />
+                      {label as string}
+                    </span>
+                  );
+                })}
               </div>
             </div>
           </div>
+        </div>
 
-          {/* Hero image collage */}
-          <div className="relative">
-            <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-4">
-                <img
-                  src={photos.heroWoman}
-                  alt={pt(lang, "home.altHeroWoman")}
-                  className="h-64 w-full rounded-3xl object-cover shadow-xl shadow-nova-900/10"
-                />
-                <img
-                  src={photos.kitchen}
-                  alt={pt(lang, "home.altKitchen")}
-                  loading="lazy"
-                  className="h-40 w-full rounded-3xl object-cover shadow-xl shadow-nova-900/10"
-                />
-              </div>
-              <div className="space-y-4 pt-10">
-                <img
-                  src={photos.cafeOwner}
-                  alt={pt(lang, "home.altCafeOwner")}
-                  loading="lazy"
-                  className="h-40 w-full rounded-3xl object-cover shadow-xl shadow-nova-900/10"
-                />
-                <img
-                  src={photos.familyHome}
-                  alt={pt(lang, "home.altFamilyHome")}
-                  loading="lazy"
-                  className="h-64 w-full rounded-3xl object-cover shadow-xl shadow-nova-900/10"
-                />
-              </div>
+        {/* Social proof strip */}
+        <div className="bg-cream-100 border-y border-slate-200/60">
+          <div className="mx-auto flex w-full max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-5 sm:px-8">
+            <div className="flex -space-x-3">
+              {testimonials.map((t) => (
+                <span
+                  key={t.name}
+                  className={`flex h-10 w-10 items-center justify-center rounded-full border-2 border-white text-[11px] font-bold text-white ${t.color}`}
+                >
+                  {t.initials}
+                </span>
+              ))}
             </div>
+            <div>
+              <p className="text-sm font-bold text-nova-950">{pt(lang, "home.socialProof")}</p>
+              <p className="text-xs text-slate-500">{pt(lang, "rev.disclaimer")}</p>
+            </div>
+            <a
+              href="#simulateur"
+              className="inline-flex items-center gap-2 rounded-full bg-nova-600 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-nova-700"
+            >
+              {pt(lang, "home.ctaSim")} <ArrowRight className="h-4 w-4" />
+            </a>
           </div>
         </div>
       </section>
@@ -199,7 +178,7 @@ export default function Home() {
         <div className="mx-auto w-full max-w-6xl">
           <div className="mb-8 max-w-2xl">
             <Eyebrow>{pt(lang, "home.simEyebrow")}</Eyebrow>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+            <h2 className="mt-5 text-3xl font-serif tracking-tight text-nova-950 sm:text-4xl">
               {pt(lang, "home.simTitle")}
             </h2>
             <p className="mt-4 text-lg text-slate-600">
@@ -215,7 +194,7 @@ export default function Home() {
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div className="max-w-xl">
             <Eyebrow>{pt(lang, "home.projEyebrow")}</Eyebrow>
-            <h2 className="reveal mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+            <h2 className="reveal mt-5 text-3xl font-serif tracking-tight text-nova-950 sm:text-4xl">
               {pt(lang, "home.projTitle")}
             </h2>
           </div>
@@ -251,7 +230,7 @@ export default function Home() {
       <Section id="ventajas" className="bg-slate-50">
         <div className="max-w-2xl">
           <Eyebrow>{pt(lang, "home.featEyebrow")}</Eyebrow>
-          <h2 className="reveal mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+          <h2 className="reveal mt-5 text-3xl font-serif tracking-tight text-nova-950 sm:text-4xl">
             {pt(lang, "home.featTitle")}
           </h2>
           <p className="reveal mt-4 text-lg text-slate-600">
@@ -284,7 +263,7 @@ export default function Home() {
         <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
           {stats.map((s) => (
             <div key={s.labelKey} className="reveal text-center">
-              <p className="text-4xl font-extrabold tracking-tight text-mint-400 lg:text-5xl">
+              <p className="text-4xl font-serif tracking-tight text-mint-400 lg:text-5xl">
                 <Counter value={s.value} suffix={s.suffix} />
               </p>
               <p className="mt-3 text-sm font-medium text-nova-200">{pt(lang, s.labelKey)}</p>
@@ -298,7 +277,7 @@ export default function Home() {
         <div className="grid gap-14 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
           <div className="lg:sticky lg:top-28">
             <Eyebrow>{pt(lang, "home.howEyebrow")}</Eyebrow>
-            <h2 className="reveal mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+            <h2 className="reveal mt-5 text-3xl font-serif tracking-tight text-nova-950 sm:text-4xl">
               {pt(lang, "home.howTitle")}
             </h2>
             <p className="reveal mt-4 text-lg text-slate-600">
@@ -369,7 +348,7 @@ export default function Home() {
           </div>
           <div className="reveal">
             <Eyebrow>{pt(lang, "home.transpEyebrow")}</Eyebrow>
-            <h2 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-ext-4xl">
+            <h2 className="mt-5 text-3xl font-serif tracking-tight text-nova-ext-4xl">
               {pt(lang, "home.transpTitle")}
             </h2>
             <p className="mt-4 text-lg text-slate-600">
@@ -396,7 +375,7 @@ export default function Home() {
       <Section id="opiniones" className="bg-white">
         <div className="mx-auto max-w-2xl text-center">
           <Eyebrow>{pt(lang, "home.revEyebrow")}</Eyebrow>
-          <h2 className="reveal mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+          <h2 className="reveal mt-5 text-3xl font-serif tracking-tight text-nova-950 sm:text-4xl">
             {pt(lang, "home.revTitle")}
           </h2>
           <p className="reveal mt-4 text-slate-600">
@@ -438,7 +417,7 @@ export default function Home() {
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
             <Eyebrow>{pt(lang, "home.faqEyebrow")}</Eyebrow>
-            <h2 className="reveal mt-5 text-3xl font-extrabold tracking-tight text-nova-950 sm:text-4xl">
+            <h2 className="reveal mt-5 text-3xl font-serif tracking-tight text-nova-950 sm:text-4xl">
               {pt(lang, "home.faqTitle")}
             </h2>
             <p className="reveal mt-4 text-slate-600">
@@ -492,7 +471,7 @@ export default function Home() {
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nova-950/95 via-nova-900/90 to-nova-800/80" />
           <div className="relative px-7 py-16 text-center sm:px-14">
-            <h2 className="text-3xl font-extrabold tracking-tight text-white sm:text-4xl">
+            <h2 className="text-3xl font-serif tracking-tight text-white sm:text-4xl">
               {pt(lang, "home.ctaTitle")}
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-lg text-nova-100">

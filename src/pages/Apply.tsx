@@ -313,7 +313,7 @@ export default function Apply() {
           <span className="flex h-16 w-16 items-center justify-center rounded-2xl bg-nova-50">
             <span className="h-8 w-8 animate-spin rounded-full border-4 border-nova-200 border-t-nova-600" />
           </span>
-          <h1 className="mt-7 text-2xl font-extrabold tracking-tight text-nova-950">
+          <h1 className="mt-7 text-2xl font-serif tracking-tight text-nova-950">
             {pt(lang, "apply.analyzingTitle")}
           </h1>
           <p className="mt-3 leading-relaxed text-slate-600">
@@ -355,7 +355,7 @@ export default function Apply() {
             <span className="inline-flex h-14 w-14 items-center justify-center rounded-2xl bg-mint-500/15 text-mint-600">
               <PartyPopper className="h-7 w-7" />
             </span>
-            <h1 className="mt-5 text-3xl font-extrabold tracking-tight text-nova-950">
+            <h1 className="mt-5 text-3xl font-serif tracking-tight text-nova-950">
               {fmt(pt(lang, "apply.sentTitleName"), form.firstName)}
             </h1>
             <p className="mt-4 leading-relaxed text-slate-600">
