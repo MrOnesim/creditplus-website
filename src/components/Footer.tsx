@@ -45,6 +45,9 @@ export default function Footer() {
             <p className="flex items-center gap-2.5">
               <Mail className="h-4 w-4 shrink-0 text-mint-400" /> {EMAIL}
             </p>
+            <p className="flex items-center gap-2.5">
+              <a href="admin.html" className="text-xs text-slate-500 hover:text-mint-400 transition">Panel de administración</a>
+            </p>
             <p className="flex items-start gap-2.5">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-mint-400" /> {ADDRESS}
             </p>

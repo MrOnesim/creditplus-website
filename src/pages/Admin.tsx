@@ -199,9 +199,14 @@ export default function Admin() {
     if (!token) return;
     const params = new URLSearchParams(window.location.search);
     const ref = params.get("ref");
-    if (ref && apps.length > 0) {
-      const found = apps.find((a) => a.ref_number === ref);
-      if (found) fetchDetail(found.id);
+    if (!ref) return;
+    const found = apps.find((a) => a.ref_number === ref);
+    if (found) {
+      fetchDetail(found.id);
+    } else if (apps.length > 0) {
+      // ref not in current page — search for it
+      setSearch(ref);
+      fetchList(1);
     }
   }, [token, apps]);
 
@@ -286,6 +291,12 @@ export default function Admin() {
             </div>
           </div>
           <div className="flex items-center gap-2">
+            <a
+              href="index.html"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-600 shadow-sm transition hover:bg-slate-50"
+            >
+              ← Sitio
+            </a>
             <button
               onClick={() => { fetchList(1); fetchStats(); }}
               className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm font-semibold text-slate-600 shadow-sm transition hover:bg-slate-50"
