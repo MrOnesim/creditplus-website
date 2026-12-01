@@ -38,6 +38,7 @@ import {
   deleteAdminApplication,
   fetchAdminApplications,
   fetchAdminFileBlob,
+  loginWithAdminCode,
   updateAdminApplication,
   type AdminApplication,
   type AdminDocument,
@@ -532,12 +533,15 @@ function ApplicationDrawer({
   const [copiedIban, setCopiedIban] = useState(false);
 
   useEffect(() => {
-    setStatus((app.status as ApplicationStatus) || "received");
-    setNotes(app.adminNotes || "");
     setConfirmDelete(false);
     setFeedback(null);
     setError(null);
-  }, [app]);
+  }, [app.id]);
+
+  useEffect(() => {
+    setStatus((app.status as ApplicationStatus) || "received");
+    setNotes(app.adminNotes || "");
+  }, [app.id, app.status, app.adminNotes]);
 
   const handleStatusChange = async (nextStatus: ApplicationStatus) => {
     setStatus(nextStatus);
@@ -931,7 +935,7 @@ export default function Admin() {
         if (err instanceof AdminApiError && err.status === 401) {
           clearStoredToken();
           setToken("");
-          setAuthError("Session expirée ou jeton administrateur invalide.");
+          setAuthError("Session expirée ou code administrateur invalide.");
         } else {
           setFetchError(err instanceof Error ? err.message : "Erreur de chargement");
         }
@@ -954,15 +958,16 @@ export default function Admin() {
     e.preventDefault();
     const trimmed = tokenInput.trim();
     if (!trimmed) {
-      setAuthError("Veuillez saisir le jeton administrateur.");
+      setAuthError("Veuillez saisir le code administrateur.");
       return;
     }
     setAuthLoading(true);
     setAuthError(null);
     try {
-      const res = await fetchAdminApplications(trimmed, { limit: 100 });
-      saveStoredToken(trimmed, remember);
-      setToken(trimmed);
+      const session = await loginWithAdminCode(trimmed);
+      const res = await fetchAdminApplications(session.token, { limit: 100 });
+      saveStoredToken(session.token, remember);
+      setToken(session.token);
       setApplications(res.applications);
       setTotalFiltered(res.total);
       setStats(res.stats);
@@ -1027,7 +1032,7 @@ export default function Admin() {
           <form onSubmit={handleLogin} className="space-y-5 p-8">
             <div>
               <label htmlFor="admin-token" className="mb-1.5 block text-sm font-bold text-slate-700">
-                Jeton d'accès administrateur
+                Code d'accès administrateur
               </label>
               <div className="relative">
                 <KeyRound className="pointer-events-none absolute top-1/2 left-3.5 h-4 w-4 -translate-y-1/2 text-slate-400" />
@@ -1036,7 +1041,7 @@ export default function Admin() {
                   type={showToken ? "text" : "password"}
                   value={tokenInput}
                   onChange={(e) => setTokenInput(e.target.value)}
-                  placeholder="Saisissez votre ADMIN_TOKEN"
+                  placeholder="Entrez votre code secret"
                   autoComplete="current-password"
                   className="w-full rounded-xl border border-slate-200 bg-white py-3 pr-11 pl-10 text-sm font-medium text-nova-950 outline-none focus:border-nova-500 focus:ring-4 focus:ring-nova-100"
                 />

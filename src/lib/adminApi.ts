@@ -82,6 +82,19 @@ async function parseError(res: Response): Promise<string> {
   return `Erreur HTTP ${res.status}`;
 }
 
+export async function loginWithAdminCode(code: string): Promise<{ token: string; expiresAt: string }> {
+  const res = await fetch(`${base}/api/admin/login`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ code }),
+  });
+
+  if (!res.ok) {
+    throw new AdminApiError(res.status, await parseError(res));
+  }
+  return res.json() as Promise<{ token: string; expiresAt: string }>;
+}
+
 export async function fetchAdminApplications(
   token: string,
   params: {

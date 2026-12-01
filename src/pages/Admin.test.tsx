@@ -99,21 +99,32 @@ describe("Admin page", () => {
     vi.restoreAllMocks();
   });
 
-  it("affiche l'écran de connexion et refuse un jeton vide", async () => {
+  it("affiche l'écran de connexion et refuse un code vide", async () => {
     const user = userEvent.setup();
     renderAdmin();
 
     expect(screen.getByText("Accès aux dossiers clients")).toBeInTheDocument();
     await user.click(screen.getByRole("button", { name: /Accéder à l'espace admin/i }));
-    expect(screen.getByText("Veuillez saisir le jeton administrateur.")).toBeInTheDocument();
+    expect(screen.getByText("Veuillez saisir le code administrateur.")).toBeInTheDocument();
   });
 
-  it("connecte l'admin, affiche les dossiers et charge les images du client", async () => {
+  it("connecte l'admin avec le code, affiche les dossiers et charge les images du client", async () => {
     const user = userEvent.setup();
+    let currentStatus = "received";
     const fetchMock = vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
       const url = String(input);
+      if (url.includes("/api/admin/login") && init?.method === "POST") {
+        return new Response(
+          JSON.stringify({ ok: true, token: "signed-session-token", expiresAt: "2026-12-02T10:30:00.000Z" }),
+          { status: 200, headers: { "Content-Type": "application/json" } },
+        );
+      }
       if (url.includes("/api/admin/applications") && (!init?.method || init.method === "GET")) {
-        return new Response(JSON.stringify(mockApplicationsResponse), {
+        const data = {
+          ...mockApplicationsResponse,
+          applications: [{ ...mockApplicationsResponse.applications[0], status: currentStatus }],
+        };
+        return new Response(JSON.stringify(data), {
           status: 200,
           headers: { "Content-Type": "application/json" },
         });
@@ -125,6 +136,7 @@ describe("Admin page", () => {
         });
       }
       if (url.includes("/api/admin/applications") && init?.method === "PATCH") {
+        currentStatus = "approved";
         return new Response(
           JSON.stringify({ ok: true, application: { id: 42, status: "approved", adminNotes: "" } }),
           { status: 200, headers: { "Content-Type": "application/json" } },
@@ -136,7 +148,7 @@ describe("Admin page", () => {
 
     renderAdmin();
 
-    await user.type(screen.getByLabelText("Jeton d'accès administrateur"), "secret-token");
+    await user.type(screen.getByLabelText("Code d'accès administrateur"), "202699");
     await user.click(screen.getByRole("button", { name: /Accéder à l'espace admin/i }));
 
     await waitFor(() => {
@@ -165,19 +177,19 @@ describe("Admin page", () => {
     });
   });
 
-  it("affiche une erreur si le jeton est refusé (401)", async () => {
+  it("affiche une erreur si le code est incorrect (401)", async () => {
     const user = userEvent.setup();
     vi.stubGlobal(
       "fetch",
-      vi.fn(async () => new Response(JSON.stringify({ error: "Jeton administrateur invalide ou manquant." }), { status: 401 })),
+      vi.fn(async () => new Response(JSON.stringify({ error: "Code administrateur incorrect." }), { status: 401 })),
     );
 
     renderAdmin();
-    await user.type(screen.getByLabelText("Jeton d'accès administrateur"), "mauvais-token");
+    await user.type(screen.getByLabelText("Code d'accès administrateur"), "mauvais-code");
     await user.click(screen.getByRole("button", { name: /Accéder à l'espace admin/i }));
 
     await waitFor(() => {
-      expect(screen.getByText("Jeton administrateur invalide ou manquant.")).toBeInTheDocument();
+      expect(screen.getByText("Code administrateur incorrect.")).toBeInTheDocument();
     });
   });
 });
