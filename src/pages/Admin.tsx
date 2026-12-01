@@ -175,7 +175,6 @@ export default function Admin() {
       if (!res.ok) throw new Error("Token inválido");
       setToken(loginInput.trim());
       setTokenState(loginInput.trim());
-      setPassword("");
     } catch (err) {
       setLoginError(String(err));
     } finally {
@@ -244,8 +243,8 @@ export default function Admin() {
                   <input
                     id="admin-password"
                     type="password"
-                    value={password}
-                    onChange={(e) => setPassword(e.target.value)}
+                    value={loginInput}
+                    onChange={(e) => setLoginInput(e.target.value)}
                     placeholder="Pega tu ADMIN_TOKEN aquí"
                     autoComplete="current-password"
                     className="w-full rounded-xl border border-slate-200 bg-slate-50 py-3 pl-10 pr-4 text-sm font-medium outline-none transition focus:border-nova-500 focus:bg-white focus:ring-4 focus:ring-nova-100"
@@ -259,7 +258,7 @@ export default function Admin() {
               )}
               <button
                 type="submit"
-                disabled={loggingIn || !password}
+                disabled={loggingIn || !loginInput}
                 className="flex w-full items-center justify-center gap-2 rounded-2xl bg-nova-600 px-6 py-3.5 font-bold text-white shadow-lg shadow-nova-600/25 transition hover:bg-nova-700 disabled:opacity-50"
               >
                 <Lock className="h-4 w-4" /> {loggingIn ? "Accediendo…" : "Acceder"}
