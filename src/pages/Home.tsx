@@ -190,12 +190,6 @@ export default function Home() {
                 />
               </div>
             </div>
-
-            <div className="animate-floaty absolute -bottom-6 -left-4 rounded-2xl border border-slate-200 bg-white/95 p-4 shadow-2xl backdrop-blur">
-              <p className="text-[11px] font-bold tracking-wider text-slate-400 uppercase">{pt(lang, "home.floatLabel")}</p>
-              <p className="text-2xl font-extrabold text-nova-800">30 min</p>
-              <p className="text-xs text-mint-600">● {pt(lang, "home.floatNote")}</p>
-            </div>
           </div>
         </div>
       </section>
