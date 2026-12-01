@@ -92,11 +92,11 @@ export default function Home() {
             alt={pt(lang, "home.altHeroWoman")}
             className="absolute inset-0 h-full w-full object-cover"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-nova-950/85 via-nova-950/55 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-nova-950/60 via-transparent to-transparent" />
+          <div className="absolute inset-0 bg-nova-950/50" />
+          <div className="absolute inset-0 bg-gradient-to-t from-nova-950/70 via-nova-950/30 to-nova-950/50" />
 
-          <div className="relative mx-auto flex h-full w-full max-w-6xl items-center px-5 sm:px-8">
-            <div className="max-w-2xl text-white">
+          <div className="relative mx-auto flex h-full w-full max-w-6xl items-center justify-center px-5 sm:px-8">
+            <div className="max-w-3xl text-center text-white">
               <span className="inline-flex items-center gap-2 rounded-full bg-mint-500/20 px-4 py-1.5 text-xs font-bold tracking-wider text-mint-300 uppercase backdrop-blur">
                 <span className="h-1.5 w-1.5 rounded-full bg-mint-400" /> {pt(lang, "home.eyebrow")}
               </span>
@@ -104,11 +104,11 @@ export default function Home() {
                 {pt(lang, "home.h1a")}{" "}
                 <span className="text-mint-400">{pt(lang, "home.h1b")}</span>
               </h1>
-              <p className="mt-6 max-w-xl text-lg leading-relaxed text-white/85">
+              <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/85">
                 {pt(lang, "home.heroText")}
               </p>
 
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
                 <a
                   href="#simulateur"
                   className="group inline-flex items-center justify-center gap-2 rounded-full bg-mint-500 px-8 py-4 text-base font-bold text-nova-950 shadow-xl shadow-mint-500/30 transition hover:-translate-y-0.5 hover:bg-mint-400"
@@ -124,7 +124,7 @@ export default function Home() {
                 </button>
               </div>
 
-              <div className="mt-10 flex flex-wrap gap-x-8 gap-y-3">
+              <div className="mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-3">
                 {[
                   [ShieldCheck, pt(lang, "home.badge1")],
                   [Landmark, pt(lang, "home.badge2")],
