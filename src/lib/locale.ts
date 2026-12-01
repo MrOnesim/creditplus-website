@@ -23,7 +23,7 @@ const countries: CountryInfo[] = [
 /** Map of locale prefixes to country code (extended heuristic) */
 const localeMap: Record<string, string> = {
   fr: "FR", be: "BE", lu: "LU",
-  es: "ES", it: "IT", pt: "PT", de: "DE",
+  es: "SV", it: "IT", pt: "PT", de: "DE",
   sv: "SV", sk: "SK",
   nl: "BE", lb: "LU",
 };
@@ -40,11 +40,11 @@ export function detectCountry(): CountryInfo {
       if (found) return found;
     }
   } catch {}
-  return countries.find((c) => c.code === "ES") ?? countries[3]; // default: Spain
+  return countries.find((c) => c.code === "SV") ?? countries[0]; // default: El Salvador
 }
 
 export function getCountryByName(name: string): CountryInfo {
-  return countries.find((c) => c.name === name) ?? countries.find((c) => c.code === "ES") ?? countries[3];
+  return countries.find((c) => c.name === name) ?? countries.find((c) => c.code === "SV") ?? countries[0];
 }
 
 export const countryNames = countries.map((c) => c.name);

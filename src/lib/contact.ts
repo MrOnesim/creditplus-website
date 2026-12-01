@@ -1,11 +1,11 @@
 /** Contact unique — WhatsApp / téléphone affiché partout sur le site. */
-export const PHONE_E164 = "+34742084822";
-export const PHONE_DIGITS = "34742084822";
-export const PHONE_DISPLAY = "+34 742 08 48 22";
+export const PHONE_E164 = "+50372898830";
+export const PHONE_DIGITS = "50372898830";
+export const PHONE_DISPLAY = "+503 7289 8830";
 export const EMAIL = "carranzacreditoplus@gmail.com";
 export const DPO_EMAIL = "carranzacreditoplus@gmail.com";
 export const CLAIMS_EMAIL = "carranzacreditoplus@gmail.com";
-export const ADDRESS = "Zaragoza, España";
+export const ADDRESS = "El Salvador";
 export const SITE_HOST = "creditplus.es";
 export const HOURS_ES = "Lun–sáb, 9:00–19:00";
 export const HOURS_FR = "Lun–sam, 9h–19h";

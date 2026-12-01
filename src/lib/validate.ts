@@ -1,26 +1,26 @@
 export function validateEmail(v: string): string | null {
-  if (v.trim().length < 2) return "Indiquez votre email";
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return "Adresse email invalide";
-  if (/\.{2,}|@.*@/.test(v)) return "Adresse email invalide";
+  if (v.trim().length < 2) return "Indique su email";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)) return "Dirección de email inválida";
+  if (/\.{2,}|@.*@/.test(v)) return "Dirección de email inválida";
   const [, domain] = v.split("@");
-  if (!domain || !domain.includes(".")) return "Adresse email invalide";
+  if (!domain || !domain.includes(".")) return "Dirección de email inválida";
   const tld = domain.split(".").pop() ?? "";
-  if (tld.length < 2) return "Adresse email invalide";
+  if (tld.length < 2) return "Dirección de email inválida";
   return null;
 }
 
 export function validatePhone(v: string): string | null {
-  if (!v.trim()) return "Indiquez votre numéro de téléphone";
+  if (!v.trim()) return "Indique su número de teléfono";
   const digits = v.replace(/\D/g, "");
-  if (digits.length < 9 || digits.length > 12) return "Numéro de téléphone invalide (9-12 chiffres)";
+  if (digits.length < 9 || digits.length > 12) return "Número de teléfono inválido (9-12 dígitos)";
   return null;
 }
 
 export function validateIBAN(v: string): string | null {
   if (!v.trim()) return null;
   const clean = v.replace(/\s/g, "").toUpperCase();
-  if (clean.length < 15 || clean.length > 34) return "IBAN : 15 à 34 caractères";
-  if (!/^[A-Z]{2}\d/.test(clean)) return "IBAN doit commencer par 2 lettres puis des chiffres";
+  if (clean.length < 15 || clean.length > 34) return "IBAN: 15 a 34 caracteres";
+  if (!/^[A-Z]{2}\d/.test(clean)) return "IBAN debe comenzar con 2 letras seguidas de digitos";
   // IBAN checksum: move first 4 chars to end, convert letters to numbers, mod 97
   const rearranged = clean.slice(4) + clean.slice(0, 4);
   const numeric = rearranged
@@ -33,7 +33,7 @@ export function validateIBAN(v: string): string | null {
     for (let i = 0; i < numeric.length; i++) {
       rem = (rem * 10 + Number(numeric[i])) % 97;
     }
-    if (rem !== 1) return "IBAN invalide (clé de contrôle erronée)";
+    if (rem !== 1) return "IBAN inválido (clave de control incorrecta)";
   }
   return null;
 }
@@ -41,7 +41,7 @@ export function validateIBAN(v: string): string | null {
 export function validateSIRET(v: string): string | null {
   if (!v.trim()) return null;
   const clean = v.replace(/\s/g, "");
-  if (!/^\d{14}$/.test(clean)) return "Le SIRET doit contenir exactement 14 chiffres";
+  if (!/^\d{14}$/.test(clean)) return "El SIRET debe contener exactamente 14 digitos";
   // Luhn algorithm
   let sum = 0;
   for (let i = 0; i < clean.length; i++) {
@@ -52,6 +52,6 @@ export function validateSIRET(v: string): string | null {
     }
     sum += d;
   }
-  if (sum % 10 !== 0) return "SIRET invalide (clé de Luhn erronée)";
+  if (sum % 10 !== 0) return "SIRET inválido (clave de Luhn incorrecta)";
   return null;
 }

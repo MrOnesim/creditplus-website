@@ -1,9 +1,9 @@
 import { createContext, useContext, useEffect, useState, type ReactNode } from "react";
 import type { Lang } from "./locale";
-import { detectLanguageByIp } from "./ipLanguage";
+// Spanish only - no IP language detection needed
 
 const STORAGE_KEY = "creditplus-lang";
-const LANGS: Lang[] = ["fr", "es", "de", "it", "pt", "nl", "sk"];
+const LANGS: Lang[] = ["es"];
 const DEFAULT_LANG: Lang = "es";
 
 type LanguageContextValue = {
@@ -25,14 +25,8 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const [lang, setLangState] = useState<Lang>(() => readSaved() ?? DEFAULT_LANG);
 
   useEffect(() => {
-    if (readSaved()) return;
-    let active = true;
-    detectLanguageByIp().then((l) => {
-      if (active) setLangState(l);
-    });
-    return () => {
-      active = false;
-    };
+    // Spanish only
+    setLangState("es");
   }, []);
 
   const setLang = (l: Lang) => {

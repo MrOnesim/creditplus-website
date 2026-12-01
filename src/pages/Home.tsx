@@ -70,7 +70,7 @@ export default function Home() {
           feesAndCommissionsSpecification: "https://creditplus.es/information-precontractuelle",
           contactPoint: {
             "@type": "ContactPoint",
-            telephone: "+34-742-08-48-22",
+            telephone: "+503-7289-8830",
             contactType: "customer service",
             availableLanguage: ["Spanish", "French"],
             hoursAvailable: "Mo-Sa 09:00-19:00",

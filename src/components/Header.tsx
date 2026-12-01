@@ -68,18 +68,9 @@ export default function Header() {
         </nav>
 
         <div className="flex items-center gap-3">
-          <select
-            value={lang}
-            onChange={(e) => setLang(e.target.value as Lang)}
-            aria-label="Langue / Language"
-            className="rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-sm font-semibold text-slate-700 transition hover:border-nova-300 focus:outline-none focus:ring-2 focus:ring-nova-500/40"
-          >
-            {(Object.keys(langNames) as Lang[]).map((l) => (
-              <option key={l} value={l}>
-                {langNames[l]}
-              </option>
-            ))}
-          </select>
+          <span className="rounded-lg border border-slate-200 bg-white px-2.5 py-2 text-sm font-semibold text-slate-700">
+            Español
+          </span>
 
           <div className="hidden items-center gap-3 lg:flex">
             <a

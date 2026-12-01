@@ -244,7 +244,7 @@ export default function Apply() {
         } catch (err) {
           console.error(err);
           setSubmitting(false);
-          setErrors((e) => ({ ...e, submit: "Échec de l'envoi. Vérifiez votre connexion puis réessayez." }));
+          setErrors((e) => ({ ...e, submit: "Error al enviar. Verifique su conexión e inténtelo de nuevo." }));
         }
       })();
       return;
@@ -277,7 +277,7 @@ export default function Apply() {
         >
           <Upload className={`h-5 w-5 shrink-0 ${fileName ? "text-mint-600" : "text-slate-400"}`} />
           <span className="flex-1 truncate font-medium text-slate-700">
-            {fileName ?? "Choisir un fichier"}
+            {fileName ?? "Elegir un archivo"}
           </span>
           {fileName && (
             <button
@@ -388,7 +388,7 @@ export default function Apply() {
               <div className="mt-3 flex flex-wrap gap-2.5">
                 <a
                   href={whatsappUrl(
-                    `Bonjour, je viens de soumettre une demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} de ${euro(form.amount, 0)} sur ${form.months} mois.\n\nRéf. dossier : ${refNumber}\nMensualité : ${euro(sim.monthly)}\nMTIC : ${euro(sim.mtic)}\nTAEG : ${nf(sim.taeg, 1)} %\n\nPièces jointes :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter à ${form.email} ou au ${form.phone}.\n\nVoir le dossier et les pièces jointes : https://nova-one-hazel.vercel.app/admin.html?ref=${refNumber}`
+                    `Hola, acabo de enviar una solicitud de préstamo ${form.kind === "personnel" ? "personal" : "profesional"} de ${euro(form.amount, 0)} a ${form.months} meses.\n\nRef. expediente: ${refNumber}\nMensualidad: ${euro(sim.monthly)}\nMTIC: ${euro(sim.mtic)}\nTAEG: ${nf(sim.taeg, 1)} %\n\nDocumentos adjuntos:\n- Documento de identidad (anverso): ${form.identityRecto?.name ?? "no proporcionado"}\n- Documento de identidad (reverso): ${form.identityVerso?.name ?? "no proporcionado"}\n- Justificante de ingresos: ${form.incomeFile?.name ?? "no proporcionado"}\n\nPor favor contácteme a ${form.email} o al ${form.phone}.\n\nVer el expediente y los documentos: https://nova-one-hazel.vercel.app/admin.html?ref=${refNumber}`
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -399,7 +399,7 @@ export default function Apply() {
                 </a>
                 <a
                   href={`mailto:?subject=${encodeURIComponent(`Demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"} - Nova`)}&body=${encodeURIComponent(
-                    `Bonjour,\n\nJe vous transmets ma demande de prêt ${form.kind === "personnel" ? "personnel" : "professionnel"}.\n\nRéf. dossier : ${refNumber}\nMontant : ${euro(form.amount, 0)}\nDurée : ${form.months} mois\nMensualité : ${euro(sim.monthly)}\nTANN : ${nf(sim.tann, 3)} %\nTAEG : ${nf(sim.taeg, 1)} %\nMTIC : ${euro(sim.mtic)}\n\nCoordonnées :\n- Nom : ${form.civility} ${form.firstName} ${form.lastName}\n- Email : ${form.email}\n- Téléphone : ${form.phone}\n\nPièces jointes à ajouter :\n- Carte d'identité (recto) : ${form.identityRecto?.name ?? "non fournie"}\n- Carte d'identité (verso) : ${form.identityVerso?.name ?? "non fournie"}\n- Justificatif de revenus : ${form.incomeFile?.name ?? "non fourni"}\n\nMerci de me recontacter.\n\nVoir le dossier et les pièces jointes : https://nova-one-hazel.vercel.app/admin.html?ref=${refNumber}\n\nCordialement`
+                    `Hola,\n\nLe envío mi solicitud de préstamo ${form.kind === "personnel" ? "personal" : "profesional"}.\n\nRef. expediente: ${refNumber}\nMonto: ${euro(form.amount, 0)}\nDuración: ${form.months} meses\nMensualidad: ${euro(sim.monthly)}\nTANN: ${nf(sim.tann, 3)} %\nTAEG: ${nf(sim.taeg, 1)} %\nMTIC: ${euro(sim.mtic)}\n\nDatos de contacto:\n- Nombre: ${form.civility} ${form.firstName} ${form.lastName}\n- Email: ${form.email}\n- Teléfono: ${form.phone}\n\nDocumentos adjuntos:\n- Documento de identidad (anverso): ${form.identityRecto?.name ?? "no proporcionado"}\n- Documento de identidad (reverso): ${form.identityVerso?.name ?? "no proporcionado"}\n- Justificante de ingresos: ${form.incomeFile?.name ?? "no proporcionado"}\n\nPor favor contácteme.\n\nVer el expediente y los documentos: https://nova-one-hazel.vercel.app/admin.html?ref=${refNumber}\n\nSaludos cordiales`
                   )}`}
                   className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-sm font-bold text-white shadow-lg shadow-rose-600/25 transition hover:-translate-y-0.5 hover:bg-rose-700"
                 >
@@ -474,12 +474,12 @@ export default function Apply() {
             {step === 0 && (
               <div className="space-y-8">
                 <div>
-                  <p className="text-sm font-bold text-nova-950">Type de financement</p>
+                  <p className="text-sm font-bold text-nova-950">Tipo de financiación</p>
                   <div className="mt-3 grid grid-cols-2 gap-3">
                     {(
                       [
-                        ["personnel", "Prêt personnel", User],
-                        ["professionnel", "Prêt professionnel", Briefcase],
+                        ["personnel", "Préstamo personal", User],
+                        ["professionnel", "Préstamo profesional", Briefcase],
                       ] as const
                     ).map(([k, label, Icon]) => (
                       <button
@@ -502,7 +502,7 @@ export default function Apply() {
                 </div>
 
                 <div>
-                  <p className="text-sm font-bold text-nova-950">Objet du financement</p>
+                  <p className="text-sm font-bold text-nova-950">Objeto del financiamiento</p>
                   <div className="mt-3 flex flex-wrap gap-2.5">
                     {purposeList.map((p) => (
                       <button
@@ -522,7 +522,7 @@ export default function Apply() {
 
                 <div>
                   <div className="flex flex-wrap items-end justify-between gap-2">
-                    <label className="text-sm font-bold text-nova-950">Montant souhaité</label>
+                    <label className="text-sm font-bold text-nova-950">Monto deseado</label>
                     <span className="text-2xl font-extrabold text-nova-700">{currency(form.amount, countryInfo.currency, 0)}</span>
                   </div>
                   <input
@@ -543,7 +543,7 @@ export default function Apply() {
 
                 <div>
                   <div className="flex items-end justify-between gap-2">
-                    <label className="text-sm font-bold text-nova-950">Durée de remboursement</label>
+                    <label className="text-sm font-bold text-nova-950">Plazo de reembolso</label>
                     <span className="text-2xl font-extrabold text-nova-700">{form.months} {pt(lang, "sim.monthsUnit")}</span>
                   </div>
                   <input
@@ -588,7 +588,7 @@ export default function Apply() {
 
                 <div className="grid gap-5 sm:grid-cols-2">
                   <div>
-                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">Prénom</label>
+                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">Nombre</label>
                     <input
                       value={form.firstName}
                       onChange={(e) => set("firstName", e.target.value)}
@@ -598,7 +598,7 @@ export default function Apply() {
                     <Err k="firstName" />
                   </div>
                   <div>
-                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">Nom</label>
+                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">Apellido</label>
                     <input
                       value={form.lastName}
                       onChange={(e) => set("lastName", e.target.value)}
@@ -609,7 +609,7 @@ export default function Apply() {
                   </div>
                   <div>
                     <label className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      <Mail className="mr-1 inline h-3.5 w-3.5" /> Email
+                      <Mail className="mr-1 inline h-3.5 w-3.5" /> Correo electrónico
                     </label>
                     <input
                       value={form.email}
@@ -621,7 +621,7 @@ export default function Apply() {
                   </div>
                   <div>
                     <label className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      <Phone className="mr-1 inline h-3.5 w-3.5" /> Téléphone mobile
+                      <Phone className="mr-1 inline h-3.5 w-3.5" /> Teléfono móvil
                     </label>
                     <input
                       value={form.phone}
@@ -633,7 +633,7 @@ export default function Apply() {
                   </div>
                   <div>
                     <label htmlFor="birth" className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      Date de naissance
+                      Fecha de nacimiento
                     </label>
                     <input
                       id="birth"
@@ -645,7 +645,7 @@ export default function Apply() {
                     <Err k="birth" />
                   </div>
                   <div>
-                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">Pays de résidence</label>
+                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">País de residencia</label>
                     <select
                       value={form.country}
                       onChange={(e) => set("country", e.target.value)}
@@ -657,7 +657,7 @@ export default function Apply() {
                     </select>
                   </div>
                   <div className="sm:col-span-2">
-                    <label htmlFor="city" className="mb-1.5 block text-sm font-semibold text-slate-600">Ville</label>
+                    <label htmlFor="city" className="mb-1.5 block text-sm font-semibold text-slate-600">Ciudad</label>
                     <input
                       id="city"
                       value={form.city}
@@ -675,7 +675,7 @@ export default function Apply() {
             {step === 2 && (
               <div className="space-y-7">
                 <div>
-                  <p className="mb-3 text-sm font-bold text-nova-950">Situation professionnelle</p>
+                  <p className="mb-3 text-sm font-bold text-nova-950">Situación laboral</p>
                   <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-3">
                     {employmentOptions.map((o) => {
                       const active = form.employment === o.id;
@@ -727,7 +727,7 @@ export default function Apply() {
                   </div>
                   <div>
                     <label className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      Charges mensuelles (loyer, crédits)
+                      Cargos mensuales (alquiler, créditos)
                     </label>
                     <input
                       type="number"
@@ -740,7 +740,7 @@ export default function Apply() {
                   </div>
                   <div>
                     <label className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      <Home className="mr-1 inline h-3.5 w-3.5" /> Situation de logement
+                      <Home className="mr-1 inline h-3.5 w-3.5" /> Situación de vivienda
                     </label>
                     <select
                       value={form.housing}
@@ -754,7 +754,7 @@ export default function Apply() {
                   </div>
                   <div className="sm:col-span-2">
                     <label className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      IBAN de versement <span className="font-normal text-slate-400">(facultatif)</span>
+                      IBAN de pago <span className="font-normal text-slate-400">(opcional)</span>
                     </label>
                     <input
                       value={form.iban}
@@ -795,26 +795,26 @@ export default function Apply() {
                 <div className="border-t border-slate-100 pt-6">
                   <p className="text-sm font-bold text-nova-950">
                     <Image className="mr-1.5 inline h-4 w-4 text-nova-600" />
-                    Pièces justificatives
+                    Documentos justificativos
                   </p>
                   <p className="mt-1 text-xs text-slate-500">
                     {pt(lang, "apply.docsNote")}
                   </p>
                   <div className="mt-4 grid gap-4 sm:grid-cols-3">
                     <FileUpload
-                      label="Carte d'identité (recto)"
+                      label="Documento de identidad (anverso)"
                       accept=".jpg,.jpeg,.png,.pdf"
                       fileName={form.identityRecto?.name ?? null}
                       onSelect={(f) => set("identityRecto", f)}
                     />
                     <FileUpload
-                      label="Carte d'identité (verso)"
+                      label="Documento de identidad (reverso)"
                       accept=".jpg,.jpeg,.png,.pdf"
                       fileName={form.identityVerso?.name ?? null}
                       onSelect={(f) => set("identityVerso", f)}
                     />
                     <FileUpload
-                      label="Justificatif de revenus"
+                      label="Justificante de ingresos"
                       accept=".jpg,.jpeg,.png,.pdf"
                       fileName={form.incomeFile?.name ?? null}
                       onSelect={(f) => set("incomeFile", f)}
@@ -827,11 +827,11 @@ export default function Apply() {
             {/* STEP 4 — summary */}
             {step === 3 && (
               <div>
-                <h2 className="text-lg font-extrabold text-nova-950">Vérifiez votre demande</h2>
+                <h2 className="text-lg font-extrabold text-nova-950">Verifique su solicitud</h2>
                 <div className="mt-5 grid gap-4 sm:grid-cols-2">
                   <dl className="divide-y divide-slate-100 rounded-2xl border border-slate-200">
                     {[
-                      ["apply.rowType", form.kind === "personnel" ? "Prêt personnel" : "Prêt professionnel"],
+                      ["apply.rowType", form.kind === "personnel" ? "Préstamo personal" : "Préstamo profesional"],
                       ["apply.rowPurpose", pt(lang, (purposeList.find((p) => p.id === form.purpose) ?? purposeList[0]).labelKey)],
                       ["apply.rowAmount", euro(form.amount, 0)],
                       ["apply.rowDuration", `${form.months} ${pt(lang, "sim.monthsUnit")}`],
@@ -898,7 +898,7 @@ export default function Apply() {
                 disabled={step === 0}
                 className="inline-flex items-center gap-2 rounded-xl px-4 py-3 text-sm font-bold text-slate-600 transition enabled:hover:bg-slate-100 disabled:opacity-0"
               >
-                <ArrowLeft className="h-4 w-4" /> Précédent
+                <ArrowLeft className="h-4 w-4" /> Anterior
               </button>
               {errors.submit && (
                 <p className="max-w-xs text-right text-sm font-semibold text-rose-600">{errors.submit}</p>
@@ -907,7 +907,7 @@ export default function Apply() {
                 onClick={next}
                 className="group inline-flex items-center gap-2 rounded-2xl bg-nova-600 px-7 py-3.5 font-bold text-white shadow-lg shadow-nova-600/25 transition hover:-translate-y-0.5 hover:bg-nova-700"
               >
-                {step === 3 ? "Envoyer ma demande" : "Continuer"}
+                {step === 3 ? "Enviar mi solicitud" : "Continuar"}
                 <ArrowRight className="h-5 w-5 transition group-hover:translate-x-1" />
               </button>
             </div>
