@@ -63,10 +63,10 @@ function createTransporter(config: EmailConfig) {
   return nodemailer.createTransport(config);
 }
 
-function formatCurrency(amount: number, currency = "€"): string {
+function formatCurrency(amount: number, currency = "$"): string {
   return new Intl.NumberFormat("fr-FR", {
     style: "currency",
-    currency: currency.replace("€", "EUR"),
+    currency: currency.replace("$", "USD"),
     minimumFractionDigits: 0,
     maximumFractionDigits: 0,
   }).format(amount);
@@ -108,7 +108,7 @@ function getPurposeLabel(kind: string, purpose: string): string {
 }
 
 function getProfileLabel(profile: string): string {
-  return profile === "prestige" ? "Prestige (revenus > 3 500 € net)" : "Particuliers (barème standard)";
+  return profile === "prestige" ? "Prestige (revenus > 3 500 $ net)" : "Particuliers (barème standard)";
 }
 
 function getEmploymentLabel(employment: string): string {

@@ -67,7 +67,7 @@ const QUICK = [1000, 5000, 10000, 15000, 20000];
 
 const nf = (n: number, d = 2) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
-const euro = (n: number, d = 2) => `${nf(n, d)} €`;
+const euro = (n: number, d = 2) => `${nf(n, d)} $`;
 
 /** Nominal annual rate by product / profile, softened for large amounts. */
 function baseRate(kind: SimulationResult["kind"], profile: SimulationResult["profile"], amount: number) {
@@ -243,8 +243,8 @@ export default function Simulator({
             <div className="mt-4">
               <Slider value={amount} min={MIN} max={MAX} step={500} onChange={setAmount} />
               <div className="mt-2 flex justify-between text-xs font-semibold text-slate-400">
-                <span>1 000 €</span>
-                <span>75 000 €</span>
+                <span>1 000 $</span>
+                <span>75 000 $</span>
               </div>
             </div>
             <div className="mt-3 flex flex-wrap gap-2">
@@ -258,7 +258,7 @@ export default function Simulator({
                       : "border-slate-200 bg-white text-slate-600 hover:border-nova-300"
                   }`}
                 >
-                  {nf(q, 0)} €
+                  {nf(q, 0)} $
                 </button>
               ))}
             </div>

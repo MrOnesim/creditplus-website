@@ -32,7 +32,7 @@ import { apiEnabled, requestUploadUrls, submitApplication, uploadToStorage, type
 
 const nf = (n: number, d = 2) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
-const euro = (n: number, d = 2) => `${nf(n, d)} €`;
+const euro = (n: number, d = 2) => `${nf(n, d)} $`;
 const currency = (n: number, sym: string, d = 2) => `${nf(n, d)} ${sym}`;
 
 const stepTitles = ["Votre prêt", "Votre identité", "Votre situation", "Récapitulatif"];
@@ -852,7 +852,7 @@ export default function Apply() {
                       ["apply.rowPhone", form.phone],
                       ["apply.rowResidence", `${form.city}, ${form.country}`],
                       ["apply.rowEmployment", employmentOptions.find((e) => e.id === form.employment)?.label ?? "—"],
-                      ["apply.rowIncome", form.income ? `${nf(Number(form.income), 0)} €` : "—"],
+                      ["apply.rowIncome", form.income ? `${nf(Number(form.income), 0)} $` : "—"],
                       ["apply.rowHousing", form.housing],
                     ].map(([k, v]) => (
                       <div key={k as string} className="flex items-center justify-between gap-3 px-4 py-2.5 text-sm">

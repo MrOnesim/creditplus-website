@@ -6,14 +6,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Simulateur de prêt personnel en ligne",
     "home.metaDesc":
-      "Simulateur de prêt personnel en ligne : de 1 000 € à 75 000 € à taux fixe. Réponse sous 1 jour ouvré. Simulation indicative, sans engagement, conçue pour l’Espagne et la zone euro.",
+      "Simulateur de prêt personnel en ligne : de 1 000 $ à 75 000 $ à taux fixe. Réponse sous 1 jour ouvré. Simulation indicative, sans engagement, conçue pour l’Espagne et la zone euro.",
     "home.ogDesc":
-      "Simulez votre prêt personnel en ligne. De 1 000 € à 75 000 €, réponse sous 1 jour ouvré, sans engagement.",
+      "Simulez votre prêt personnel en ligne. De 1 000 $ à 75 000 $, réponse sous 1 jour ouvré, sans engagement.",
     "home.eyebrow": "Crédit en 24 heures · Approbation immédiate",
     "home.h1a": "Prêt personnel",
     "home.h1b": "en 24 heures",
     "home.heroText":
-      "Simulez un prêt de 1 000 € à 75 000 € à taux fixe, sans caution. Réponse de principe sous 1 jour ouvré. L’offre définitive dépend de l’étude de votre dossier.",
+      "Simulez un prêt de 1 000 $ à 75 000 $ à taux fixe, sans caution. Réponse de principe sous 1 jour ouvré. L’offre définitive dépend de l’étude de votre dossier.",
     "home.ctaSim": "Lancer la simulation",
     "home.ctaApply": "Faire ma demande",
     "home.badge1": "Sécurité bancaire",
@@ -88,13 +88,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Prêt Professionnel",
     "sim.objective": "Quel est votre objectif ?",
     "sim.amountLabel": "Combien voulez-vous demander ?",
-    "sim.amountRange": "Entre 1 000 € et 75 000 €",
+    "sim.amountRange": "Entre 1 000 $ et 75 000 $",
     "sim.durationLabel": "Dans combien de mois ?",
     "sim.profileLabel": "Profil",
     "sim.profileParticuliers": "Particuliers",
     "sim.profileParticuliersHint": "Barème standard",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Revenus > 3 500 € net",
+    "sim.profilePrestigeHint": "Revenus > 3 500 $ net",
     "sim.fixedTitle": "Le taux et le montant des mensualités restent inchangés !",
     "sim.fixedText":
       "Le taux d'intérêt et le montant des mensualités des prêts personnels sont fixes pour toute la durée du prêt.",
@@ -269,10 +269,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Achat d'un véhicule",
     "pr.activite": "Lancer son activité",
     "pr.regroupement": "Regrouper ses crédits",
-    "pr.travauxAmt": "dès 3 000 €",
-    "pr.autoAmt": "dès 5 000 €",
-    "pr.activiteAmt": "dès 10 000 €",
-    "pr.regroupementAmt": "jusqu'à 75 000 €",
+    "pr.travauxAmt": "dès 3 000 $",
+    "pr.autoAmt": "dès 5 000 $",
+    "pr.activiteAmt": "dès 10 000 $",
+    "pr.regroupementAmt": "jusqu'à 75 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Retour à l'accueil",
@@ -321,7 +321,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "Vous devez être majeur",
     "apply.errBirthInvalid": "Date de naissance invalide",
     "apply.errCity": "Indiquez votre ville",
-    "apply.errIncome": "Revenu net mensuel requis (min. 300 €)",
+    "apply.errIncome": "Revenu net mensuel requis (min. 300 $)",
     "apply.errCharges": "Montant invalide",
     "apply.errConsent": "Vous devez accepter la politique de confidentialité",
     "apply.altAdvisorSide": "Conseillère CreditPlus",
@@ -345,7 +345,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Réclamations & médiation",
     "footer.demo": "Un crédit vous engage et doit être remboursé.",
     "footer.exemple":
-      "Exemple représentatif : prêt personnel de 1 000 € sur 18 mois, TANN fixe 10,700 %, TAEG 14,3 %, 18 mensualités de 62,06 €, MTIC 1 139,69 € (intérêts 117,01 €, droits de timbre 5,08 €, frais 17,60 €). Un crédit vous engage et doit être remboursé. Offre soumise à étude et acceptation.",
+      "Exemple représentatif : prêt personnel de 1 000 $ sur 18 mois, TANN fixe 10,700 %, TAEG 14,3 %, 18 mensualités de 62,06 $, MTIC 1 139,69 $ (intérêts 117,01 $, droits de timbre 5,08 $, frais 17,60 $). Un crédit vous engage et doit être remboursé. Offre soumise à étude et acceptation.",
   },
 
   es: {
@@ -434,13 +434,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Préstamo profesional",
     "sim.objective": "¿Cuál es tu objetivo?",
     "sim.amountLabel": "¿Cuánto quieres pedir?",
-    "sim.amountRange": "Entre 1 000 € y 75 000 €",
+    "sim.amountRange": "Entre 1 000 $ y 75 000 $",
     "sim.durationLabel": "¿En cuántos meses?",
     "sim.profileLabel": "Perfil",
     "sim.profileParticuliers": "Particulares",
     "sim.profileParticuliersHint": "Tarifa estándar",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Ingresos > 3 500 € netos",
+    "sim.profilePrestigeHint": "Ingresos > 3 500 $ netos",
     "sim.fixedTitle": "¡El tipo y las mensualidades no cambian!",
     "sim.fixedText":
       "El tipo de interés y las mensualidades de los préstamos personales son fijos durante toda la vida del préstamo.",
@@ -606,10 +606,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Compra de un vehículo",
     "pr.activite": "Lanzar tu actividad",
     "pr.regroupement": "Consolidar tus créditos",
-    "pr.travauxAmt": "desde 3 000 €",
-    "pr.autoAmt": "desde 5 000 €",
-    "pr.activiteAmt": "desde 10 000 €",
-    "pr.regroupementAmt": "hasta 75 000 €",
+    "pr.travauxAmt": "desde 3 000 $",
+    "pr.autoAmt": "desde 5 000 $",
+    "pr.activiteAmt": "desde 10 000 $",
+    "pr.regroupementAmt": "hasta 75 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Volver al inicio",
@@ -658,7 +658,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "Debe ser mayor de edad",
     "apply.errBirthInvalid": "Fecha de nacimiento no válida",
     "apply.errCity": "Indique su ciudad",
-    "apply.errIncome": "Ingreso neto mensual requerido (mín. 300 €)",
+    "apply.errIncome": "Ingreso neto mensual requerido (mín. 300 $)",
     "apply.errCharges": "Importe no válido",
     "apply.errConsent": "Debe aceptar la política de privacidad",
     "apply.altAdvisorSide": "Asesora de CreditPlus",
@@ -682,21 +682,21 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reclamaciones y mediación",
     "footer.demo": "Un crédito le compromete y debe reembolsarse.",
     "footer.exemple":
-      "Ejemplo representativo: préstamo personal de 1 000 € a 18 meses, TANN fijo 10,700 %, TAEG 14,3 %, 18 cuotas de 62,06 €, MTIC 1 139,69 € (intereses 117,01 €, impuestos de timbre 5,08 €, comisiones 17,60 €). Un crédito le compromete y debe reembolsarse. Oferta sujeta a estudio y aceptación.",
+      "Ejemplo representativo: préstamo personal de 1 000 $ a 18 meses, TANN fijo 10,700 %, TAEG 14,3 %, 18 cuotas de 62,06 $, MTIC 1 139,69 $ (intereses 117,01 $, impuestos de timbre 5,08 $, comisiones 17,60 $). Un crédito le compromete y debe reembolsarse. Oferta sujeta a estudio y aceptación.",
   },
 
   sk: {
     /* Home */
     "home.title": "CreditPlus · Online simulátor osobnej pôžičky",
     "home.metaDesc":
-      "Online simulátor osobnej pôžičky: od 1 000 € do 75 000 € s pevnou úrokovou sadzbou. Odpoveď do 1 pracovného dňa, bezpečné, transparentné a určené pre eurozónu.",
+      "Online simulátor osobnej pôžičky: od 1 000 $ do 75 000 $ s pevnou úrokovou sadzbou. Odpoveď do 1 pracovného dňa, bezpečné, transparentné a určené pre eurozónu.",
     "home.ogDesc":
-      "Nasimulujte a získajte svoju osobnú pôžičku online. Od 1 000 € do 75 000 €, odpoveď do 1 pracovného dňa, bez záväzkov.",
+      "Nasimulujte a získajte svoju osobnú pôžičku online. Od 1 000 $ do 75 000 $, odpoveď do 1 pracovného dňa, bez záväzkov.",
     "home.eyebrow": "Zodpovedný úver v eurozóne",
     "home.h1a": "Simulátor osobnej pôžičky",
     "home.h1b": "online",
     "home.heroText":
-      "Získajte schválenú pôžičku už do 1 pracovného dňa. Bezpečne, transparentne a šité na mieru eurozóne: od 1 000 € do 75 000 €, s pevnou sadzbou, bez ručiteľa.",
+      "Získajte schválenú pôžičku už do 1 pracovného dňa. Bezpečne, transparentne a šité na mieru eurozóne: od 1 000 $ do 75 000 $, s pevnou sadzbou, bez ručiteľa.",
     "home.ctaSim": "Spustiť simuláciu",
     "home.ctaApply": "Podajte žiadosť",
     "home.badge1": "Banková bezpečnosť",
@@ -770,13 +770,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Profesionálna pôžička",
     "sim.objective": "Aký je váš cieľ?",
     "sim.amountLabel": "Koľko si chcete požičať?",
-    "sim.amountRange": "Od 1 000 € do 75 000 €",
+    "sim.amountRange": "Od 1 000 $ do 75 000 $",
     "sim.durationLabel": "Na koľko mesiacov?",
     "sim.profileLabel": "Profil",
     "sim.profileParticuliers": "Fyzické osoby",
     "sim.profileParticuliersHint": "Štandardná sadzba",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Príjem > 3 500 € netto",
+    "sim.profilePrestigeHint": "Príjem > 3 500 $ netto",
     "sim.fixedTitle": "Sadzba a výška splátok sa nemenia!",
     "sim.fixedText":
       "Úroková sadzba a výška splátok osobných pôžičiek sú pevné po celú dobu trvania pôžičky.",
@@ -892,13 +892,13 @@ const content: Record<Lang, Record<string, string>> = {
     /* data — testimonials */
     "t1.quote":
       "Pôžičku som simulovala v nedeľu večer a v utorok podpísala. Splátka zobrazená simulátorom bola presne taká, ako v zmluve.",
-    "t1.city": "Lyon · Pôžička na práce 18 000 €",
+    "t1.city": "Lyon · Pôžička na práce 18 000 $",
     "t2.quote":
       "Detail celkových nákladov vrátane kolkov mi umožnil seriózne porovnanie s mojou bankou. Nikto iný mi to neukázal tak jasne.",
-    "t2.city": "Brusel · Konsolidácia 27 500 €",
+    "t2.city": "Brusel · Konsolidácia 27 500 $",
     "t3.quote":
       "Ako živnostníčka som sa bála procesu. Poradkyňa mi zavolala do dvadsiatich minút a žiadosť bola uzavretá na druhý deň.",
-    "t3.city": "Miláno · Profesionálna pôžička 40 000 €",
+    "t3.city": "Miláno · Profesionálna pôžička 40 000 $",
 
     /* data — faqs */
     q1: "Ako získam odpoveď do 1 pracovného dňa?",
@@ -939,10 +939,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Kúpa vozidla",
     "pr.activite": "Rozbehnúť vlastný biznis",
     "pr.regroupement": "Konsolidovať svoje úvery",
-    "pr.travauxAmt": "od 3 000 €",
-    "pr.autoAmt": "od 5 000 €",
-    "pr.activiteAmt": "od 10 000 €",
-    "pr.regroupementAmt": "až do 75 000 €",
+    "pr.travauxAmt": "od 3 000 $",
+    "pr.autoAmt": "od 5 000 $",
+    "pr.activiteAmt": "od 10 000 $",
+    "pr.regroupementAmt": "až do 75 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Späť na úvod",
@@ -991,7 +991,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "Musíte byť plnoletý",
     "apply.errBirthInvalid": "Neplatný dátum narodenia",
     "apply.errCity": "Uveďte svoje mesto",
-    "apply.errIncome": "Vyžaduje sa čistý mesačný príjem (min. 300 €)",
+    "apply.errIncome": "Vyžaduje sa čistý mesačný príjem (min. 300 $)",
     "apply.errCharges": "Neplatná suma",
     "apply.errConsent": "Musíte prijať zásady ochrany osobných údajov",
     "apply.altAdvisorSide": "Poradkyňa CreditPlus",
@@ -1015,21 +1015,21 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reklamácie a mediácia",
     "footer.demo": "Úver vás zaväzuje a musí byť splatený.",
     "footer.exemple":
-      "Reprezentatívny príklad: osobná pôžička 1 000 € na 18 mesiacov, pevný TANN 10,700 %, TAEG 14,3 %, 18 splátok po 62,06 €, MTIC 1 139,69 € (úroky 117,01 €, kolky 5,08 €, poplatky 17,60 €). Úver vás zaväzuje a musí byť splatený. Ponuka podlieha posúdeniu a schváleniu.",
+      "Reprezentatívny príklad: osobná pôžička 1 000 $ na 18 mesiacov, pevný TANN 10,700 %, TAEG 14,3 %, 18 splátok po 62,06 $, MTIC 1 139,69 $ (úroky 117,01 $, kolky 5,08 $, poplatky 17,60 $). Úver vás zaväzuje a musí byť splatený. Ponuka podlieha posúdeniu a schváleniu.",
   },
 
   de: {
     /* Home */
     "home.title": "CreditPlus · Online-Rechner für Privatdarlehen",
     "home.metaDesc":
-      "Online-Rechner für Privatdarlehen: von 1.000 € bis 75.000 € zum Festzins. Antwort innerhalb von 1 Werktag, sicher, transparent und für die Eurozone konzipiert.",
+      "Online-Rechner für Privatdarlehen: von 1.000 $ bis 75.000 $ zum Festzins. Antwort innerhalb von 1 Werktag, sicher, transparent und für die Eurozone konzipiert.",
     "home.ogDesc":
-      "Simulieren und erhalten Sie Ihr Privatdarlehen online. Von 1.000 € bis 75.000 €, Antwort innerhalb von 1 Werktag, ohne Verpflichtung.",
+      "Simulieren und erhalten Sie Ihr Privatdarlehen online. Von 1.000 $ bis 75.000 $, Antwort innerhalb von 1 Werktag, ohne Verpflichtung.",
     "home.eyebrow": "Verantwortungsvolle Kredite in der Eurozone",
     "home.h1a": "Online-Rechner für Privatdarlehen",
     "home.h1b": "online",
     "home.heroText":
-      "Erhalten Sie Ihre Kreditzusage in nur 30 Minuten. Sicher, transparent und für die Eurozone konzipiert: von 1.000 € bis 75.000 €, zum Festzins, ohne Bürge.",
+      "Erhalten Sie Ihre Kreditzusage in nur 30 Minuten. Sicher, transparent und für die Eurozone konzipiert: von 1.000 $ bis 75.000 $, zum Festzins, ohne Bürge.",
     "home.ctaSim": "Simulation starten",
     "home.ctaApply": "Antrag stellen",
     "home.badge1": "Bankensicherheit",
@@ -1103,13 +1103,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Geschäftsdarlehen",
     "sim.objective": "Was ist Ihr Ziel?",
     "sim.amountLabel": "Wie viel möchten Sie beantragen?",
-    "sim.amountRange": "Zwischen 1.000 € und 75.000 €",
+    "sim.amountRange": "Zwischen 1.000 $ und 75.000 $",
     "sim.durationLabel": "Auf wie viele Monate?",
     "sim.profileLabel": "Profil",
     "sim.profileParticuliers": "Privatkunden",
     "sim.profileParticuliersHint": "Standardtarif",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Einkommen > 3.500 € netto",
+    "sim.profilePrestigeHint": "Einkommen > 3.500 $ netto",
     "sim.fixedTitle": "Der Zinssatz und die Raten bleiben unverändert!",
     "sim.fixedText":
       "Der Zinssatz und die Höhe der Raten von Privatdarlehen sind für die gesamte Laufzeit fest.",
@@ -1225,13 +1225,13 @@ const content: Record<Lang, Record<string, string>> = {
     /* data — testimonials */
     "t1.quote":
       "Ich habe meinen Kredit an einem Sonntagabend simuliert und am Dienstag unterschrieben. Die vom Rechner angezeigte Rate entsprach exakt der des Vertrags.",
-    "t1.city": "Lyon · Renovierungskredit 18.000 €",
+    "t1.city": "Lyon · Renovierungskredit 18.000 $",
     "t2.quote":
       "Die Aufschlüsselung der Gesamtkosten inklusive Stempelsteuern ermöglichte mir einen ernsthaften Vergleich mit meiner Bank. Niemand sonst hatte es mir so klar gezeigt.",
-    "t2.city": "Brüssel · Umschuldung 27.500 €",
+    "t2.city": "Brüssel · Umschuldung 27.500 $",
     "t3.quote":
       "Als Selbstständige hatte ich Angst vor dem Ablauf. Eine Beraterin rief mich binnen zwanzig Minuten an und der Antrag war am nächsten Tag abgeschlossen.",
-    "t3.city": "Mailand · Geschäftsdarlehen 40.000 €",
+    "t3.city": "Mailand · Geschäftsdarlehen 40.000 $",
 
     /* data — faqs */
     q1: "Wie erhalte ich eine Antwort innerhalb von 1 Werktag?",
@@ -1272,10 +1272,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Kauf eines Fahrzeugs",
     "pr.activite": "Eine eigene Tätigkeit starten",
     "pr.regroupement": "Kredite zusammenführen",
-    "pr.travauxAmt": "ab 3.000 €",
-    "pr.autoAmt": "ab 5.000 €",
-    "pr.activiteAmt": "ab 10.000 €",
-    "pr.regroupementAmt": "bis zu 75.000 €",
+    "pr.travauxAmt": "ab 3.000 $",
+    "pr.autoAmt": "ab 5.000 $",
+    "pr.activiteAmt": "ab 10.000 $",
+    "pr.regroupementAmt": "bis zu 75.000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Zurück zur Startseite",
@@ -1324,7 +1324,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "Sie müssen volljährig sein",
     "apply.errBirthInvalid": "Ungültiges Geburtsdatum",
     "apply.errCity": "Bitte Stadt angeben",
-    "apply.errIncome": "Monatliches Nettoeinkommen erforderlich (mind. 300 €)",
+    "apply.errIncome": "Monatliches Nettoeinkommen erforderlich (mind. 300 $)",
     "apply.errCharges": "Ungültiger Betrag",
     "apply.errConsent": "Sie müssen die Datenschutzerklärung akzeptieren",
     "apply.altAdvisorSide": "Prêt-Nova-Beraterin",
@@ -1348,21 +1348,21 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Beschwerden & Vermittlung",
     "footer.demo": "Ein Kredit verpflichtet und muss zurückgezahlt werden.",
     "footer.exemple":
-      "Repräsentatives Beispiel: Privatdarlehen über 1.000 € auf 18 Monate, fester TANN 10,700 %, TAEG 14,3 %, 18 Raten à 62,06 €, MTIC 1.139,69 € (Zinsen 117,01 €, Stempelsteuer 5,08 €, Gebühren 17,60 €). Ein Kredit verpflichtet und muss zurückgezahlt werden. Angebot vorbehaltlich Prüfung und Annahme.",
+      "Repräsentatives Beispiel: Privatdarlehen über 1.000 $ auf 18 Monate, fester TANN 10,700 %, TAEG 14,3 %, 18 Raten à 62,06 $, MTIC 1.139,69 $ (Zinsen 117,01 $, Stempelsteuer 5,08 $, Gebühren 17,60 $). Ein Kredit verpflichtet und muss zurückgezahlt werden. Angebot vorbehaltlich Prüfung und Annahme.",
   },
 
   nl: {
     /* Home */
     "home.title": "CreditPlus · Online-calculator voor persoonlijke lening",
     "home.metaDesc":
-      "Online-calculator voor een persoonlijke lening: van 1.000 € tot 75.000 € tegen vaste rente. Antwoord binnen 1 werkdag, veilig, transparant en ontworpen voor de eurozone.",
+      "Online-calculator voor een persoonlijke lening: van 1.000 $ tot 75.000 $ tegen vaste rente. Antwoord binnen 1 werkdag, veilig, transparant en ontworpen voor de eurozone.",
     "home.ogDesc":
-      "Simuleer en verkrijg uw persoonlijke lening online. Van 1.000 € tot 75.000 €, antwoord binnen 1 werkdag, zonder verplichting.",
+      "Simuleer en verkrijg uw persoonlijke lening online. Van 1.000 $ tot 75.000 $, antwoord binnen 1 werkdag, zonder verplichting.",
     "home.eyebrow": "Verantwoord krediet in de eurozone",
     "home.h1a": "Online-calculator voor persoonlijke lening",
     "home.h1b": "online",
     "home.heroText":
-      "Simuleer een lening van 1.000 € tot 75.000 € tegen vaste rente, zonder borg. Voorlopige reactie binnen 1 werkdag. Het definitieve aanbod hangt af van de beoordeling van uw dossier.",
+      "Simuleer een lening van 1.000 $ tot 75.000 $ tegen vaste rente, zonder borg. Voorlopige reactie binnen 1 werkdag. Het definitieve aanbod hangt af van de beoordeling van uw dossier.",
     "home.ctaSim": "Simulatie starten",
     "home.ctaApply": "Aanvraag indienen",
     "home.badge1": "Bankveiligheid",
@@ -1436,13 +1436,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Professionele lening",
     "sim.objective": "Wat is uw doel?",
     "sim.amountLabel": "Hoeveel wilt u lenen?",
-    "sim.amountRange": "Tussen 1.000 € en 75.000 €",
+    "sim.amountRange": "Tussen 1.000 $ en 75.000 $",
     "sim.durationLabel": "Over hoeveel maanden?",
     "sim.profileLabel": "Profiel",
     "sim.profileParticuliers": "Particulieren",
     "sim.profileParticuliersHint": "Standaardtarief",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Inkomen > 3.500 € netto",
+    "sim.profilePrestigeHint": "Inkomen > 3.500 $ netto",
     "sim.fixedTitle": "De rente en het bedrag van de maandlasten veranderen niet!",
     "sim.fixedText":
       "De rentevoet en de hoogte van de maandlasten van persoonlijke leningen zijn vast voor de hele looptijd.",
@@ -1558,13 +1558,13 @@ const content: Record<Lang, Record<string, string>> = {
     /* data — testimonials */
     "t1.quote":
       "Ik simuleerde mijn lening op zondagavond en ondertekende op dinsdag. De door de simulator aangekondigde maandlast was exact die van het contract.",
-    "t1.city": "Lyon · Renovatielening 18.000 €",
+    "t1.city": "Lyon · Renovatielening 18.000 $",
     "t2.quote":
       "Het detail van de totale kosten, inclusief zegelrechten, stelde me in staat serieus te vergelijken met mijn bank. Niemand anders had het me zo duidelijk getoond.",
-    "t2.city": "Brussel · Herfinanciering 27.500 €",
+    "t2.city": "Brussel · Herfinanciering 27.500 $",
     "t3.quote":
       "Als zelfstandige was ik bang voor het traject. Een adviseuse belde me binnen twintig minuten en het dossier was de volgende dag afgerond.",
-    "t3.city": "Milaan · Professionele lening 40.000 €",
+    "t3.city": "Milaan · Professionele lening 40.000 $",
 
     /* data — faqs */
     q1: "Hoe krijg ik binnen 1 werkdag een antwoord?",
@@ -1605,10 +1605,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Aankoop van een voertuig",
     "pr.activite": "Een eigen activiteit starten",
     "pr.regroupement": "Uw kredieten samenvoegen",
-    "pr.travauxAmt": "vanaf 3.000 €",
-    "pr.autoAmt": "vanaf 5.000 €",
-    "pr.activiteAmt": "vanaf 10.000 €",
-    "pr.regroupementAmt": "tot 75.000 €",
+    "pr.travauxAmt": "vanaf 3.000 $",
+    "pr.autoAmt": "vanaf 5.000 $",
+    "pr.activiteAmt": "vanaf 10.000 $",
+    "pr.regroupementAmt": "tot 75.000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Terug naar de startpagina",
@@ -1657,7 +1657,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "U moet meerderjarig zijn",
     "apply.errBirthInvalid": "Ongeldige geboortedatum",
     "apply.errCity": "Geef uw stad op",
-    "apply.errIncome": "Netto maandinkomen vereist (min. 300 €)",
+    "apply.errIncome": "Netto maandinkomen vereist (min. 300 $)",
     "apply.errCharges": "Ongeldig bedrag",
     "apply.errConsent": "U moet het privacybeleid aanvaarden",
     "apply.altAdvisorSide": "CreditPlus-adviseuse",
@@ -1681,21 +1681,21 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Klachten & bemiddeling",
     "footer.demo": "Een krediet verbindt u en moet worden terugbetaald.",
     "footer.exemple":
-      "Representatief voorbeeld: persoonlijke lening van 1 000 € op 18 maanden, vaste TANN 10,700 %, TAEG 14,3 %, 18 maandlasten van 62,06 €, MTIC 1 139,69 € (interesten 117,01 €, zegelrechten 5,08 €, kosten 17,60 €). Een krediet verbindt u en moet worden terugbetaald. Aanbod onder voorbehoud van onderzoek en aanvaarding.",
+      "Representatief voorbeeld: persoonlijke lening van 1 000 $ op 18 maanden, vaste TANN 10,700 %, TAEG 14,3 %, 18 maandlasten van 62,06 $, MTIC 1 139,69 $ (interesten 117,01 $, zegelrechten 5,08 $, kosten 17,60 $). Een krediet verbindt u en moet worden terugbetaald. Aanbod onder voorbehoud van onderzoek en aanvaarding.",
   },
 
   pt: {
     /* Home */
     "home.title": "CreditPlus · Simulador de empréstimo pessoal online",
     "home.metaDesc":
-      "Simulador de empréstimo pessoal online: de 1 000 € a 75 000 € a taxa fixa. Resposta em 1 dia útil, seguro, transparente e pensado para a zona euro.",
+      "Simulador de empréstimo pessoal online: de 1 000 $ a 75 000 $ a taxa fixa. Resposta em 1 dia útil, seguro, transparente e pensado para a zona euro.",
     "home.ogDesc":
-      "Simule e obtenha o seu empréstimo pessoal online. De 1 000 € a 75 000 €, resposta em 1 dia útil, sem compromisso.",
+      "Simule e obtenha o seu empréstimo pessoal online. De 1 000 $ a 75 000 $, resposta em 1 dia útil, sem compromisso.",
     "home.eyebrow": "Crédito responsável na zona euro",
     "home.h1a": "Simulador de empréstimo pessoal",
     "home.h1b": "online",
     "home.heroText":
-      "Simule um empréstimo de 1 000 € a 75 000 € a taxa fixa, sem fiador. Resposta de princípio em 1 dia útil. A oferta definitiva depende da análise do processo.",
+      "Simule um empréstimo de 1 000 $ a 75 000 $ a taxa fixa, sem fiador. Resposta de princípio em 1 dia útil. A oferta definitiva depende da análise do processo.",
     "home.ctaSim": "Iniciar a simulação",
     "home.ctaApply": "Fazer o meu pedido",
     "home.badge1": "Segurança bancária",
@@ -1770,13 +1770,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Empréstimo profissional",
     "sim.objective": "Qual é o seu objetivo?",
     "sim.amountLabel": "Quanto quer pedir?",
-    "sim.amountRange": "Entre 1 000 € e 75 000 €",
+    "sim.amountRange": "Entre 1 000 $ e 75 000 $",
     "sim.durationLabel": "Em quantos meses?",
     "sim.profileLabel": "Perfil",
     "sim.profileParticuliers": "Particulares",
     "sim.profileParticuliersHint": "Tabela padrão",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Rendimentos > 3 500 € líquidos",
+    "sim.profilePrestigeHint": "Rendimentos > 3 500 $ líquidos",
     "sim.fixedTitle": "A taxa e o montante das mensalidades não mudam!",
     "sim.fixedText":
       "A taxa de juro e o montante das mensalidades dos empréstimos pessoais são fixos durante toda a duração do empréstimo.",
@@ -1892,13 +1892,13 @@ const content: Record<Lang, Record<string, string>> = {
     /* data — testimonials */
     "t1.quote":
       "Simulei o meu empréstimo num domingo à noite e assinei na terça-feira. A mensalidade anunciada pelo simulador era exatamente a do contrato.",
-    "t1.city": "Lyon · Empréstimo para obras 18 000 €",
+    "t1.city": "Lyon · Empréstimo para obras 18 000 $",
     "t2.quote":
       "O detalhe do custo total, selos incluídos, permitiu-me comparar seriamente com o meu banco. Ninguém mais me tinha mostrado tão claramente.",
-    "t2.city": "Bruxelas · Consolidação 27 500 €",
+    "t2.city": "Bruxelas · Consolidação 27 500 $",
     "t3.quote":
       "Como trabalhadora independente, tinha medo do processo. Uma consultora ligou-me em vinte minutos e o processo ficou concluído no dia seguinte.",
-    "t3.city": "Milão · Empréstimo profissional 40 000 €",
+    "t3.city": "Milão · Empréstimo profissional 40 000 $",
 
     /* data — faqs */
     q1: "Como obter uma resposta em 1 dia útil?",
@@ -1939,10 +1939,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Compra de um veículo",
     "pr.activite": "Lançar a sua atividade",
     "pr.regroupement": "Consolidar os seus créditos",
-    "pr.travauxAmt": "a partir de 3 000 €",
-    "pr.autoAmt": "a partir de 5 000 €",
-    "pr.activiteAmt": "a partir de 10 000 €",
-    "pr.regroupementAmt": "até 75 000 €",
+    "pr.travauxAmt": "a partir de 3 000 $",
+    "pr.autoAmt": "a partir de 5 000 $",
+    "pr.activiteAmt": "a partir de 10 000 $",
+    "pr.regroupementAmt": "até 75 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Voltar ao início",
@@ -1991,7 +1991,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "Tem de ser maior de idade",
     "apply.errBirthInvalid": "Data de nascimento inválida",
     "apply.errCity": "Indique a sua cidade",
-    "apply.errIncome": "Rendimento líquido mensal obrigatório (mín. 300 €)",
+    "apply.errIncome": "Rendimento líquido mensal obrigatório (mín. 300 $)",
     "apply.errCharges": "Montante inválido",
     "apply.errConsent": "Tem de aceitar a política de privacidade",
     "apply.altAdvisorSide": "Consultora CreditPlus",
@@ -2015,21 +2015,21 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reclamações e mediação",
     "footer.demo": "Um crédito obriga-o e deve ser reembolsado.",
     "footer.exemple":
-      "Exemplo representativo: empréstimo pessoal de 1 000 € a 18 meses, TANN fixo 10,700 %, TAEG 14,3 %, 18 mensalidades de 62,06 €, MTIC 1 139,69 € (juros 117,01 €, imposto de selo 5,08 €, comissões 17,60 €). Um crédito obriga-o e deve ser reembolsado. Oferta sujeita a análise e aceitação.",
+      "Exemplo representativo: empréstimo pessoal de 1 000 $ a 18 meses, TANN fixo 10,700 %, TAEG 14,3 %, 18 mensalidades de 62,06 $, MTIC 1 139,69 $ (juros 117,01 $, imposto de selo 5,08 $, comissões 17,60 $). Um crédito obriga-o e deve ser reembolsado. Oferta sujeita a análise e aceitação.",
   },
 
   it: {
     /* Home */
     "home.title": "CreditPlus · Simulatore di prestito personale online",
     "home.metaDesc":
-      "Simulatore di prestito personale online: da 1 000 € a 75 000 € a tasso fisso. Risposta entro 1 giorno lavorativo, sicuro, trasparente e pensato per la zona euro.",
+      "Simulatore di prestito personale online: da 1 000 $ a 75 000 $ a tasso fisso. Risposta entro 1 giorno lavorativo, sicuro, trasparente e pensato per la zona euro.",
     "home.ogDesc":
-      "Simula e ottieni il tuo prestito personale online. Da 1 000 € a 75 000 €, risposta entro 1 giorno lavorativo, senza impegno.",
+      "Simula e ottieni il tuo prestito personale online. Da 1 000 $ a 75 000 $, risposta entro 1 giorno lavorativo, senza impegno.",
     "home.eyebrow": "Credito responsabile nella zona euro",
     "home.h1a": "Simulatore di prestito personale",
     "home.h1b": "online",
     "home.heroText":
-      "Ottieni il tuo prestito approvato entro 1 giorno lavorativo. Sicuro, trasparente e pensato per la zona euro: da 1 000 € a 75 000 €, a tasso fisso, senza garante.",
+      "Ottieni il tuo prestito approvato entro 1 giorno lavorativo. Sicuro, trasparente e pensato per la zona euro: da 1 000 $ a 75 000 $, a tasso fisso, senza garante.",
     "home.ctaSim": "Avvia la simulazione",
     "home.ctaApply": "Invia la richiesta",
     "home.badge1": "Sicurezza bancaria",
@@ -2104,13 +2104,13 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Prestito professionale",
     "sim.objective": "Qual è il tuo obiettivo?",
     "sim.amountLabel": "Quanto vuoi richiedere?",
-    "sim.amountRange": "Tra 1 000 € e 75 000 €",
+    "sim.amountRange": "Tra 1 000 $ e 75 000 $",
     "sim.durationLabel": "In quanti mesi?",
     "sim.profileLabel": "Profilo",
     "sim.profileParticuliers": "Privati",
     "sim.profileParticuliersHint": "Tariffa standard",
     "sim.profilePrestige": "Prestige",
-    "sim.profilePrestigeHint": "Reddito > 3 500 € netto",
+    "sim.profilePrestigeHint": "Reddito > 3 500 $ netto",
     "sim.fixedTitle": "Il tasso e l'importo delle rate restano invariati!",
     "sim.fixedText":
       "Il tasso d'interesse e l'importo delle rate dei prestiti personali sono fissi per tutta la durata del prestito.",
@@ -2226,13 +2226,13 @@ const content: Record<Lang, Record<string, string>> = {
     /* data — testimonials */
     "t1.quote":
       "Ho simulato il mio prestito domenica sera e firmato martedì. La rata annunciata dal simulatore era esattamente quella del contratto.",
-    "t1.city": "Lione · Prestito per lavori 18 000 €",
+    "t1.city": "Lione · Prestito per lavori 18 000 $",
     "t2.quote":
       "Il dettaglio del costo totale, bolli compresi, mi ha permesso di confrontarmi seriamente con la mia banca. Nessun altro me lo aveva mostrato così chiaramente.",
-    "t2.city": "Bruxelles · Consolidamento 27 500 €",
+    "t2.city": "Bruxelles · Consolidamento 27 500 $",
     "t3.quote":
       "Da libera professionista, avevo paura del percorso. Una consulente mi ha richiamata in venti minuti e la pratica è stata chiusa il giorno dopo.",
-    "t3.city": "Milano · Prestito professionale 40 000 €",
+    "t3.city": "Milano · Prestito professionale 40 000 $",
 
     /* data — faqs */
     q1: "Come ottenere una risposta entro 1 giorno lavorativo?",
@@ -2273,10 +2273,10 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.auto": "Acquisto di un veicolo",
     "pr.activite": "Avviare la propria attività",
     "pr.regroupement": "Consolidare i propri crediti",
-    "pr.travauxAmt": "da 3 000 €",
-    "pr.autoAmt": "da 5 000 €",
-    "pr.activiteAmt": "da 10 000 €",
-    "pr.regroupementAmt": "fino a 75 000 €",
+    "pr.travauxAmt": "da 3 000 $",
+    "pr.autoAmt": "da 5 000 $",
+    "pr.activiteAmt": "da 10 000 $",
+    "pr.regroupementAmt": "fino a 75 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Torna alla home",
@@ -2325,7 +2325,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errAdult": "Devi essere maggiorenne",
     "apply.errBirthInvalid": "Data di nascita non valida",
     "apply.errCity": "Indica la tua città",
-    "apply.errIncome": "Reddito netto mensile richiesto (min. 300 €)",
+    "apply.errIncome": "Reddito netto mensile richiesto (min. 300 $)",
     "apply.errCharges": "Importo non valido",
     "apply.errConsent": "Devi accettare l'informativa sulla privacy",
     "apply.altAdvisorSide": "Consulente CreditPlus",
@@ -2349,7 +2349,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reclami e mediazione",
     "footer.demo": "Un credito ti impegna e deve essere rimborsato.",
     "footer.exemple":
-      "Esempio rappresentativo: prestito personale di 1 000 € su 18 mesi, TANN fisso 10,700 %, TAEG 14,3 %, 18 rate da 62,06 €, MTIC 1 139,69 € (interessi 117,01 €, imposta di bollo 5,08 €, spese 17,60 €). Un credito ti impegna e deve essere rimborsato. Offerta soggetta a valutazione e accettazione.",
+      "Esempio rappresentativo: prestito personale di 1 000 $ su 18 mesi, TANN fisso 10,700 %, TAEG 14,3 %, 18 rate da 62,06 $, MTIC 1 139,69 $ (interessi 117,01 $, imposta di bollo 5,08 $, spese 17,60 $). Un credito ti impegna e deve essere rimborsato. Offerta soggetta a valutazione e accettazione.",
   },
 };
 

@@ -250,7 +250,7 @@ function getPurposeLabel(kind: string, purpose: string): string {
 }
 
 function getProfileLabel(profile: string): string {
-  return profile === "prestige" ? "Prestige (revenus > 3 500 € net)" : "Particuliers (barème standard)";
+  return profile === "prestige" ? "Prestige (revenus > 3 500 $ net)" : "Particuliers (barème standard)";
 }
 
 function getEmploymentLabel(employment: string): string {
