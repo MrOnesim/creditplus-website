@@ -90,7 +90,7 @@ export default function Home() {
           <img
             src={photos.heroWoman}
             alt={pt(lang, "home.altHeroWoman")}
-            className="absolute inset-0 h-full w-full object-cover object-top"
+            className="absolute inset-0 h-full w-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-nova-950/85 via-nova-950/55 to-transparent" />
           <div className="absolute inset-0 bg-gradient-to-t from-nova-950/60 via-transparent to-transparent" />
