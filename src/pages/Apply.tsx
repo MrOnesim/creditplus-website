@@ -527,15 +527,15 @@ export default function Apply() {
                   </div>
                   <input
                     type="range"
-                    min={1000}
-                    max={75000}
+                    min={3000}
+                    max={95000}
                     step={500}
                     value={form.amount}
                     onChange={(e) => set("amount", Number(e.target.value))}
                     style={{
                       background: `linear-gradient(90deg, var(--color-nova-600) ${
-                        ((form.amount - 1000) / 74000) * 100
-                      }%, #e2e8f0 ${((form.amount - 1000) / 74000) * 100}%)`,
+                        ((form.amount - 3000) / 92000) * 100
+                      }%, #e2e8f0 ${((form.amount - 3000) / 92000) * 100}%)`,
                     }}
                     className="mt-4 h-2 w-full rounded-full"
                   />

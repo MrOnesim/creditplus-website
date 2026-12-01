@@ -352,14 +352,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Simulador de préstamo personal en línea",
     "home.metaDesc":
-      "Simulador de préstamo personal en línea: de 1 000 € a 75 000 € a tipo fijo. Respuesta en 1 día hábil. Simulación orientativa, sin compromiso, pensada para España y la zona euro.",
+      "Simulador de préstamo personal en línea: de 3 000 $ a 95 000 $ a tipo fijo. Crédito en 24 horas. Simulación orientativa, sin compromiso, pensada para El Salvador.",
     "home.ogDesc":
-      "Simula tu préstamo personal en línea. De 1 000 € a 75 000 €, respuesta en 1 día hábil, sin compromiso.",
+      "Simula tu préstamo personal en línea. De 3 000 $ a 95 000 $, crédito en 24 horas, sin compromiso.",
     "home.eyebrow": "Crédito del Estado · Aprobación en 24 h",
     "home.h1a": "Préstamo personal",
     "home.h1b": "respaldado por el Estado",
     "home.heroText":
-      "Préstamo personal de 1 000 € a 75 000 € a tipo fijo, sin aval. Crédito ofrecido y concedido en 24 horas, a la demanda. La oferta definitiva depende del estudio de tu expediente.",
+      "Préstamo personal de 3 000 $ a 95 000 $ a tipo fijo, sin aval. Crédito ofrecido y concedido en 24 horas, a la demanda. La oferta definitiva depende del estudio de tu expediente.",
     "home.ctaSim": "Iniciar la simulación",
     "home.ctaApply": "Hacer mi solicitud",
     "home.badge1": "Seguridad bancaria",

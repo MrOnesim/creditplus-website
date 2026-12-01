@@ -44,8 +44,8 @@ export const steps = [
 ];
 
 export const stats = [
-  { value: 75000, suffix: " €", labelKey: "stat1" },
-  { value: 1000, suffix: " €", labelKey: "stat2" },
+  { value: 95000, suffix: " $", labelKey: "stat1" },
+  { value: 3000, suffix: " $", labelKey: "stat2" },
   { value: 14, suffix: " j", labelKey: "stat3" },
   { value: 18, suffix: " m", labelKey: "stat4" },
 ];

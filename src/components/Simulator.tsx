@@ -147,7 +147,7 @@ export default function Simulator({
   const { lang } = useLanguage();
   const [kind, setKind] = useState<SimulationResult["kind"]>("personnel");
   const [profile, setProfile] = useState<SimulationResult["profile"]>("particuliers");
-  const [amount, setAmount] = useState(1000);
+  const [amount, setAmount] = useState(10000);
   const [months, setMonths] = useState(18);
   const [purpose, setPurpose] = useState(personalPurposes[0].id);
   const [email, setEmail] = useState("");

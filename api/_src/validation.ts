@@ -21,7 +21,7 @@ export const applicationSchema = z.object({
   kind: z.enum(["personnel", "professionnel"]),
   profile: z.enum(["particuliers", "prestige"]),
   purpose: z.string().min(1).max(60),
-  amount: z.number().int().min(1000).max(75000),
+  amount: z.number().int().min(3000).max(95000),
   months: z.number().int().min(18).max(84),
   monthly: z.number().positive(),
   tann: z.number().positive(),
