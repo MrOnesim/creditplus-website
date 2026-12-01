@@ -34,10 +34,8 @@
     }
   ],
   "rewrites": [
-    { "source": "/admin", "destination": "/admin.html" },
     { "source": "/api/health/ready", "destination": "/api/health" },
     { "source": "/api/health/live", "destination": "/api/health" },
-    { "source": "/api/admin/(.*)", "destination": "/api/admin" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "env": {

@@ -86,39 +86,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
 
   const pool = getPool();
 
-  // GET - Admin only (list applications)
-  if (req.method === "GET") {
-    const token = process.env.ADMIN_TOKEN;
-    if (!token) {
-      log.error("ADMIN_TOKEN not configured — admin access denied");
-      return res.status(500).json({ error: "Server misconfiguration" });
-    }
-    const authHeader = getHeader(req, "authorization");
-    if (authHeader !== `Bearer ${token}`) {
-      log.warn("Unauthorized GET attempt");
-      return res.status(401).json({ error: "Unauthorized" });
-    }
-
-    const startTime = Date.now();
-    try {
-      const { rows } = await pool.query(
-        `SELECT a.id, a.ref_number, a.status, a.kind, a.profile, a.purpose, a.amount, a.months,
-                a.civility, a.first_name, a.last_name, a.email, a.phone, a.country, a.city, a.created_at,
-                COALESCE(json_agg(d.*) FILTER (WHERE d.id IS NOT NULL), '[]') AS documents
-         FROM applications a
-         LEFT JOIN documents d ON d.application_id = a.id
-         GROUP BY a.id
-         ORDER BY a.created_at DESC
-         LIMIT 50`,
-      );
-      log.info("Applications listed", { count: rows.length, latencyMs: Date.now() - startTime });
-      return res.status(200).json(rows);
-    } catch (error) {
-      log.error("List applications error", { error: error as Error });
-      return res.status(500).json({ error: "Internal error" });
-    }
-  }
-
   // Only POST allowed for application submission
   if (req.method !== "POST") {
     return res.status(405).json({ error: "Method not allowed" });
