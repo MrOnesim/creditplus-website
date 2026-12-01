@@ -15,9 +15,11 @@ const linkHrefs = [
 export function Logo({ light = false }: { light?: boolean }) {
   return (
     <a href="index.html" className="flex items-center gap-2.5">
-      <span className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-nova-600 to-mint-500 shadow-lg shadow-nova-600/25">
-        <span className="text-[15px] font-extrabold tracking-tight text-white">C</span>
-      </span>
+      <img
+        src="images/creditplus-logo.webp"
+        alt="CreditPlus"
+        className="h-10 w-10 shrink-0 rounded-xl object-contain"
+      />
       <span className={`text-lg font-extrabold tracking-tight ${light ? "text-white" : "text-nova-950"}`}>
         Credit<span className="text-mint-500">Plus</span>
       </span>
