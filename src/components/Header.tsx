@@ -20,7 +20,7 @@ export function Logo({ light = false }: { light?: boolean }) {
         className="h-10 w-10 shrink-0 rounded-xl object-contain"
       />
       <span className={`text-lg font-extrabold tracking-tight ${light ? "text-white" : "text-nova-950"}`}>
-        Credit<span className="text-mint-500">Plus</span>
+        Credito<span className="text-mint-500">Plus</span>
       </span>
     </a>
   );
