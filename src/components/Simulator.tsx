@@ -60,7 +60,7 @@ const icons: Record<string, typeof Car> = {
 };
 
 const MIN = 1000;
-const MAX = 75000;
+const MAX = 95000;
 const MIN_M = 18;
 const MAX_M = 84;
 const QUICK = [1000, 5000, 10000, 15000, 20000];
@@ -244,7 +244,7 @@ export default function Simulator({
               <Slider value={amount} min={MIN} max={MAX} step={500} onChange={setAmount} />
               <div className="mt-2 flex justify-between text-xs font-semibold text-slate-400">
                 <span>1 000 $</span>
-                <span>75 000 $</span>
+                <span>95 000 $</span>
               </div>
             </div>
             <div className="mt-3 flex flex-wrap gap-2">

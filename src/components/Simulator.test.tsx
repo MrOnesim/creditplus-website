@@ -41,7 +41,7 @@ describe("computeSimulation", () => {
   });
 
   it("gère le cas extrême (montant max, durée max)", () => {
-    const r = computeSimulation("personnel", "prestige", "Projet", 75000, 84);
+    const r = computeSimulation("personnel", "prestige", "Projet", 95000, 84);
     expect(r.monthly).toBeGreaterThan(0);
     expect(r.mtic).toBeGreaterThan(r.amount);
     expect(r.tann).toBeLessThanOrEqual(8.5);

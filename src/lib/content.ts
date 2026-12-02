@@ -6,14 +6,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Simulateur de prêt personnel en ligne",
     "home.metaDesc":
-      "Simulateur de prêt personnel en ligne : de 1 000 $ à 75 000 $ à taux fixe. Réponse sous 1 jour ouvré. Simulation indicative, sans engagement, conçue pour l’Espagne et la zone euro.",
+      "Simulateur de prêt personnel en ligne : de 1 000 $ à 95 000 $ à taux fixe. Réponse sous 1 jour ouvré. Simulation indicative, sans engagement, conçue pour l’Espagne et la zone euro.",
     "home.ogDesc":
-      "Simulez votre prêt personnel en ligne. De 1 000 $ à 75 000 $, réponse sous 1 jour ouvré, sans engagement.",
+      "Simulez votre prêt personnel en ligne. De 1 000 $ à 95 000 $, réponse sous 1 jour ouvré, sans engagement.",
     "home.eyebrow": "Crédit en 24 heures · Approbation immédiate",
     "home.h1a": "Prêt personnel",
     "home.h1b": "en 24 heures",
     "home.heroText":
-      "Simulez un prêt de 1 000 $ à 75 000 $ à taux fixe, sans caution. Réponse de principe sous 1 jour ouvré. L’offre définitive dépend de l’étude de votre dossier.",
+      "Simulez un prêt de 1 000 $ à 95 000 $ à taux fixe, sans caution. Réponse de principe sous 1 jour ouvré. L’offre définitive dépend de l’étude de votre dossier.",
     "home.ctaSim": "Lancer la simulation",
     "home.ctaApply": "Faire ma demande",
     "home.badge1": "Sécurité bancaire",
@@ -88,7 +88,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Prêt Professionnel",
     "sim.objective": "Quel est votre objectif ?",
     "sim.amountLabel": "Combien voulez-vous demander ?",
-    "sim.amountRange": "Entre 1 000 $ et 75 000 $",
+    "sim.amountRange": "Entre 1 000 $ et 95 000 $",
     "sim.durationLabel": "Dans combien de mois ?",
     "sim.profileLabel": "Profil",
     "sim.profileParticuliers": "Particuliers",
@@ -272,7 +272,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "dès 3 000 $",
     "pr.autoAmt": "dès 5 000 $",
     "pr.activiteAmt": "dès 10 000 $",
-    "pr.regroupementAmt": "jusqu'à 75 000 $",
+    "pr.regroupementAmt": "jusqu'à 95 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Retour à l'accueil",
@@ -434,7 +434,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Préstamo profesional",
     "sim.objective": "¿Cuál es tu objetivo?",
     "sim.amountLabel": "¿Cuánto quieres pedir?",
-    "sim.amountRange": "Entre 1 000 $ y 75 000 $",
+    "sim.amountRange": "Entre 1 000 $ y 95 000 $",
     "sim.durationLabel": "¿En cuántos meses?",
     "sim.profileLabel": "Perfil",
     "sim.profileParticuliers": "Particulares",
@@ -609,7 +609,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "desde 3 000 $",
     "pr.autoAmt": "desde 5 000 $",
     "pr.activiteAmt": "desde 10 000 $",
-    "pr.regroupementAmt": "hasta 75 000 $",
+    "pr.regroupementAmt": "hasta 95 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Volver al inicio",
@@ -689,14 +689,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Online simulátor osobnej pôžičky",
     "home.metaDesc":
-      "Online simulátor osobnej pôžičky: od 1 000 $ do 75 000 $ s pevnou úrokovou sadzbou. Odpoveď do 1 pracovného dňa, bezpečné, transparentné a určené pre eurozónu.",
+      "Online simulátor osobnej pôžičky: od 1 000 $ do 95 000 $ s pevnou úrokovou sadzbou. Odpoveď do 1 pracovného dňa, bezpečné, transparentné a určené pre eurozónu.",
     "home.ogDesc":
-      "Nasimulujte a získajte svoju osobnú pôžičku online. Od 1 000 $ do 75 000 $, odpoveď do 1 pracovného dňa, bez záväzkov.",
+      "Nasimulujte a získajte svoju osobnú pôžičku online. Od 1 000 $ do 95 000 $, odpoveď do 1 pracovného dňa, bez záväzkov.",
     "home.eyebrow": "Zodpovedný úver v eurozóne",
     "home.h1a": "Simulátor osobnej pôžičky",
     "home.h1b": "online",
     "home.heroText":
-      "Získajte schválenú pôžičku už do 1 pracovného dňa. Bezpečne, transparentne a šité na mieru eurozóne: od 1 000 $ do 75 000 $, s pevnou sadzbou, bez ručiteľa.",
+      "Získajte schválenú pôžičku už do 1 pracovného dňa. Bezpečne, transparentne a šité na mieru eurozóne: od 1 000 $ do 95 000 $, s pevnou sadzbou, bez ručiteľa.",
     "home.ctaSim": "Spustiť simuláciu",
     "home.ctaApply": "Podajte žiadosť",
     "home.badge1": "Banková bezpečnosť",
@@ -770,7 +770,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Profesionálna pôžička",
     "sim.objective": "Aký je váš cieľ?",
     "sim.amountLabel": "Koľko si chcete požičať?",
-    "sim.amountRange": "Od 1 000 $ do 75 000 $",
+    "sim.amountRange": "Od 1 000 $ do 95 000 $",
     "sim.durationLabel": "Na koľko mesiacov?",
     "sim.profileLabel": "Profil",
     "sim.profileParticuliers": "Fyzické osoby",
@@ -942,7 +942,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "od 3 000 $",
     "pr.autoAmt": "od 5 000 $",
     "pr.activiteAmt": "od 10 000 $",
-    "pr.regroupementAmt": "až do 75 000 $",
+    "pr.regroupementAmt": "až do 95 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Späť na úvod",
@@ -1022,14 +1022,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Online-Rechner für Privatdarlehen",
     "home.metaDesc":
-      "Online-Rechner für Privatdarlehen: von 1.000 $ bis 75.000 $ zum Festzins. Antwort innerhalb von 1 Werktag, sicher, transparent und für die Eurozone konzipiert.",
+      "Online-Rechner für Privatdarlehen: von 1.000 $ bis 95.000 $ zum Festzins. Antwort innerhalb von 1 Werktag, sicher, transparent und für die Eurozone konzipiert.",
     "home.ogDesc":
-      "Simulieren und erhalten Sie Ihr Privatdarlehen online. Von 1.000 $ bis 75.000 $, Antwort innerhalb von 1 Werktag, ohne Verpflichtung.",
+      "Simulieren und erhalten Sie Ihr Privatdarlehen online. Von 1.000 $ bis 95.000 $, Antwort innerhalb von 1 Werktag, ohne Verpflichtung.",
     "home.eyebrow": "Verantwortungsvolle Kredite in der Eurozone",
     "home.h1a": "Online-Rechner für Privatdarlehen",
     "home.h1b": "online",
     "home.heroText":
-      "Erhalten Sie Ihre Kreditzusage in nur 30 Minuten. Sicher, transparent und für die Eurozone konzipiert: von 1.000 $ bis 75.000 $, zum Festzins, ohne Bürge.",
+      "Erhalten Sie Ihre Kreditzusage in nur 30 Minuten. Sicher, transparent und für die Eurozone konzipiert: von 1.000 $ bis 95.000 $, zum Festzins, ohne Bürge.",
     "home.ctaSim": "Simulation starten",
     "home.ctaApply": "Antrag stellen",
     "home.badge1": "Bankensicherheit",
@@ -1103,7 +1103,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Geschäftsdarlehen",
     "sim.objective": "Was ist Ihr Ziel?",
     "sim.amountLabel": "Wie viel möchten Sie beantragen?",
-    "sim.amountRange": "Zwischen 1.000 $ und 75.000 $",
+    "sim.amountRange": "Zwischen 1.000 $ und 95.000 $",
     "sim.durationLabel": "Auf wie viele Monate?",
     "sim.profileLabel": "Profil",
     "sim.profileParticuliers": "Privatkunden",
@@ -1275,7 +1275,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "ab 3.000 $",
     "pr.autoAmt": "ab 5.000 $",
     "pr.activiteAmt": "ab 10.000 $",
-    "pr.regroupementAmt": "bis zu 75.000 $",
+    "pr.regroupementAmt": "bis zu 95.000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Zurück zur Startseite",
@@ -1355,14 +1355,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Online-calculator voor persoonlijke lening",
     "home.metaDesc":
-      "Online-calculator voor een persoonlijke lening: van 1.000 $ tot 75.000 $ tegen vaste rente. Antwoord binnen 1 werkdag, veilig, transparant en ontworpen voor de eurozone.",
+      "Online-calculator voor een persoonlijke lening: van 1.000 $ tot 95.000 $ tegen vaste rente. Antwoord binnen 1 werkdag, veilig, transparant en ontworpen voor de eurozone.",
     "home.ogDesc":
-      "Simuleer en verkrijg uw persoonlijke lening online. Van 1.000 $ tot 75.000 $, antwoord binnen 1 werkdag, zonder verplichting.",
+      "Simuleer en verkrijg uw persoonlijke lening online. Van 1.000 $ tot 95.000 $, antwoord binnen 1 werkdag, zonder verplichting.",
     "home.eyebrow": "Verantwoord krediet in de eurozone",
     "home.h1a": "Online-calculator voor persoonlijke lening",
     "home.h1b": "online",
     "home.heroText":
-      "Simuleer een lening van 1.000 $ tot 75.000 $ tegen vaste rente, zonder borg. Voorlopige reactie binnen 1 werkdag. Het definitieve aanbod hangt af van de beoordeling van uw dossier.",
+      "Simuleer een lening van 1.000 $ tot 95.000 $ tegen vaste rente, zonder borg. Voorlopige reactie binnen 1 werkdag. Het definitieve aanbod hangt af van de beoordeling van uw dossier.",
     "home.ctaSim": "Simulatie starten",
     "home.ctaApply": "Aanvraag indienen",
     "home.badge1": "Bankveiligheid",
@@ -1436,7 +1436,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Professionele lening",
     "sim.objective": "Wat is uw doel?",
     "sim.amountLabel": "Hoeveel wilt u lenen?",
-    "sim.amountRange": "Tussen 1.000 $ en 75.000 $",
+    "sim.amountRange": "Tussen 1.000 $ en 95.000 $",
     "sim.durationLabel": "Over hoeveel maanden?",
     "sim.profileLabel": "Profiel",
     "sim.profileParticuliers": "Particulieren",
@@ -1608,7 +1608,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "vanaf 3.000 $",
     "pr.autoAmt": "vanaf 5.000 $",
     "pr.activiteAmt": "vanaf 10.000 $",
-    "pr.regroupementAmt": "tot 75.000 $",
+    "pr.regroupementAmt": "tot 95.000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Terug naar de startpagina",
@@ -1688,14 +1688,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Simulador de empréstimo pessoal online",
     "home.metaDesc":
-      "Simulador de empréstimo pessoal online: de 1 000 $ a 75 000 $ a taxa fixa. Resposta em 1 dia útil, seguro, transparente e pensado para a zona euro.",
+      "Simulador de empréstimo pessoal online: de 1 000 $ a 95 000 $ a taxa fixa. Resposta em 1 dia útil, seguro, transparente e pensado para a zona euro.",
     "home.ogDesc":
-      "Simule e obtenha o seu empréstimo pessoal online. De 1 000 $ a 75 000 $, resposta em 1 dia útil, sem compromisso.",
+      "Simule e obtenha o seu empréstimo pessoal online. De 1 000 $ a 95 000 $, resposta em 1 dia útil, sem compromisso.",
     "home.eyebrow": "Crédito responsável na zona euro",
     "home.h1a": "Simulador de empréstimo pessoal",
     "home.h1b": "online",
     "home.heroText":
-      "Simule um empréstimo de 1 000 $ a 75 000 $ a taxa fixa, sem fiador. Resposta de princípio em 1 dia útil. A oferta definitiva depende da análise do processo.",
+      "Simule um empréstimo de 1 000 $ a 95 000 $ a taxa fixa, sem fiador. Resposta de princípio em 1 dia útil. A oferta definitiva depende da análise do processo.",
     "home.ctaSim": "Iniciar a simulação",
     "home.ctaApply": "Fazer o meu pedido",
     "home.badge1": "Segurança bancária",
@@ -1770,7 +1770,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Empréstimo profissional",
     "sim.objective": "Qual é o seu objetivo?",
     "sim.amountLabel": "Quanto quer pedir?",
-    "sim.amountRange": "Entre 1 000 $ e 75 000 $",
+    "sim.amountRange": "Entre 1 000 $ e 95 000 $",
     "sim.durationLabel": "Em quantos meses?",
     "sim.profileLabel": "Perfil",
     "sim.profileParticuliers": "Particulares",
@@ -1942,7 +1942,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "a partir de 3 000 $",
     "pr.autoAmt": "a partir de 5 000 $",
     "pr.activiteAmt": "a partir de 10 000 $",
-    "pr.regroupementAmt": "até 75 000 $",
+    "pr.regroupementAmt": "até 95 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Voltar ao início",
@@ -2022,14 +2022,14 @@ const content: Record<Lang, Record<string, string>> = {
     /* Home */
     "home.title": "CreditPlus · Simulatore di prestito personale online",
     "home.metaDesc":
-      "Simulatore di prestito personale online: da 1 000 $ a 75 000 $ a tasso fisso. Risposta entro 1 giorno lavorativo, sicuro, trasparente e pensato per la zona euro.",
+      "Simulatore di prestito personale online: da 1 000 $ a 95 000 $ a tasso fisso. Risposta entro 1 giorno lavorativo, sicuro, trasparente e pensato per la zona euro.",
     "home.ogDesc":
-      "Simula e ottieni il tuo prestito personale online. Da 1 000 $ a 75 000 $, risposta entro 1 giorno lavorativo, senza impegno.",
+      "Simula e ottieni il tuo prestito personale online. Da 1 000 $ a 95 000 $, risposta entro 1 giorno lavorativo, senza impegno.",
     "home.eyebrow": "Credito responsabile nella zona euro",
     "home.h1a": "Simulatore di prestito personale",
     "home.h1b": "online",
     "home.heroText":
-      "Ottieni il tuo prestito approvato entro 1 giorno lavorativo. Sicuro, trasparente e pensato per la zona euro: da 1 000 $ a 75 000 $, a tasso fisso, senza garante.",
+      "Ottieni il tuo prestito approvato entro 1 giorno lavorativo. Sicuro, trasparente e pensato per la zona euro: da 1 000 $ a 95 000 $, a tasso fisso, senza garante.",
     "home.ctaSim": "Avvia la simulazione",
     "home.ctaApply": "Invia la richiesta",
     "home.badge1": "Sicurezza bancaria",
@@ -2104,7 +2104,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.tabPro": "Prestito professionale",
     "sim.objective": "Qual è il tuo obiettivo?",
     "sim.amountLabel": "Quanto vuoi richiedere?",
-    "sim.amountRange": "Tra 1 000 $ e 75 000 $",
+    "sim.amountRange": "Tra 1 000 $ e 95 000 $",
     "sim.durationLabel": "In quanti mesi?",
     "sim.profileLabel": "Profilo",
     "sim.profileParticuliers": "Privati",
@@ -2276,7 +2276,7 @@ const content: Record<Lang, Record<string, string>> = {
     "pr.travauxAmt": "da 3 000 $",
     "pr.autoAmt": "da 5 000 $",
     "pr.activiteAmt": "da 10 000 $",
-    "pr.regroupementAmt": "fino a 75 000 $",
+    "pr.regroupementAmt": "fino a 95 000 $",
 
     /* Apply — extra UI */
     "apply.backHome": "Torna alla home",

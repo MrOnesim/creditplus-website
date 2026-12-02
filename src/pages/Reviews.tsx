@@ -56,7 +56,7 @@ export default function Reviews() {
 
           <div className="mt-16 grid gap-6 rounded-3xl bg-nova-950 p-8 text-white sm:grid-cols-4 sm:p-10">
             {[
-              ["75 000 $", pt(lang, "stat1")],
+              ["95 000 $", pt(lang, "stat1")],
               ["1 000 $", pt(lang, "stat2")],
               ["14 j", pt(lang, "stat3")],
               ["18 m", pt(lang, "stat4")],
