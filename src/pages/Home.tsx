@@ -30,6 +30,7 @@ const icons: Record<string, typeof Zap> = {
 
 export default function Home() {
   const { lang } = useLanguage();
+  const homeEyebrow = pt(lang, "home.eyebrow");
   useEffect(() => {
     const hash = window.location.hash;
     if (hash) {
@@ -97,9 +98,11 @@ export default function Home() {
 
           <div className="relative mx-auto flex h-full w-full max-w-6xl items-center justify-center px-5 sm:px-8">
             <div className="max-w-3xl text-center text-white">
-              <span className="inline-flex items-center gap-2 rounded-full bg-mint-500/20 px-4 py-1.5 text-xs font-bold tracking-wider text-mint-300 uppercase backdrop-blur">
-                <span className="h-1.5 w-1.5 rounded-full bg-mint-400" /> {pt(lang, "home.eyebrow")}
-              </span>
+              {homeEyebrow && (
+                <span className="inline-flex items-center gap-2 rounded-full bg-mint-500/20 px-4 py-1.5 text-xs font-bold tracking-wider text-mint-300 uppercase backdrop-blur">
+                  <span className="h-1.5 w-1.5 rounded-full bg-mint-400" /> {homeEyebrow}
+                </span>
+              )}
               <h1 className="font-serif mt-6 text-5xl leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
                 {pt(lang, "home.h1a")}{" "}
                 <span className="text-mint-400">{pt(lang, "home.h1b")}</span>

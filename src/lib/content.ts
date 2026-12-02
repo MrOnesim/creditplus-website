@@ -355,7 +355,7 @@ const content: Record<Lang, Record<string, string>> = {
       "Simulador de préstamo personal en línea: de 3 000 $ a 95 000 $ a tipo fijo. Crédito en 24 horas. Simulación orientativa, sin compromiso, pensada para El Salvador.",
     "home.ogDesc":
       "Simula tu préstamo personal en línea. De 3 000 $ a 95 000 $, crédito en 24 horas, sin compromiso.",
-    "home.eyebrow": "Crédito del Estado · Aprobación en 24 h",
+    "home.eyebrow": "",
     "home.h1a": "Préstamo personal",
     "home.h1b": "respaldado por el Estado",
     "home.heroText":
