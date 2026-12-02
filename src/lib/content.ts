@@ -345,7 +345,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Réclamations & médiation",
     "footer.demo": "Un crédit vous engage et doit être remboursé.",
     "footer.exemple":
-      "Exemple représentatif : prêt personnel de 1 000 $ sur 18 mois, TANN fixe 10,700 %, TAEG 14,3 %, 18 mensualités de 62,06 $, MTIC 1 139,69 $ (intérêts 117,01 $, droits de timbre 5,08 $, frais 17,60 $). Un crédit vous engage et doit être remboursé. Offre soumise à étude et acceptation.",
+      "Exemple représentatif : prêt personnel de 1 000 $ sur 18 mois, TANN fixe 4 %, TAEG 7,6 %, 18 mensualités de 58,96 $, MTIC 1 081,69 $ (intérêts 61,24 $, droits de timbre 2,85 $, frais 17,60 $). Un crédit vous engage et doit être remboursé. Offre soumise à étude et acceptation.",
   },
 
   es: {
@@ -682,7 +682,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reclamaciones y mediación",
     "footer.demo": "Un crédito le compromete y debe reembolsarse.",
     "footer.exemple":
-      "Ejemplo representativo: préstamo personal de 1 000 $ a 18 meses, TANN fijo 10,700 %, TAEG 14,3 %, 18 cuotas de 62,06 $, MTIC 1 139,69 $ (intereses 117,01 $, impuestos de timbre 5,08 $, comisiones 17,60 $). Un crédito le compromete y debe reembolsarse. Oferta sujeta a estudio y aceptación.",
+      "Ejemplo representativo: préstamo personal de 1 000 $ a 18 meses, TANN fijo 4 %, TAEG 7,6 %, 18 cuotas de 58,96 $, MTIC 1 081,69 $ (intereses 61,24 $, impuestos de timbre 2,85 $, comisiones 17,60 $). Un crédito le compromete y debe reembolsarse. Oferta sujeta a estudio y aceptación.",
   },
 
   sk: {
@@ -1015,7 +1015,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reklamácie a mediácia",
     "footer.demo": "Úver vás zaväzuje a musí byť splatený.",
     "footer.exemple":
-      "Reprezentatívny príklad: osobná pôžička 1 000 $ na 18 mesiacov, pevný TANN 10,700 %, TAEG 14,3 %, 18 splátok po 62,06 $, MTIC 1 139,69 $ (úroky 117,01 $, kolky 5,08 $, poplatky 17,60 $). Úver vás zaväzuje a musí byť splatený. Ponuka podlieha posúdeniu a schváleniu.",
+      "Reprezentatívny príklad: osobná pôžička 1 000 $ na 18 mesiacov, pevný TANN 4 %, TAEG 7,6 %, 18 splátok po 58,96 $, MTIC 1 081,69 $ (úroky 61,24 $, kolky 2,85 $, poplatky 17,60 $). Úver vás zaväzuje a musí byť splatený. Ponuka podlieha posúdeniu a schváleniu.",
   },
 
   de: {
@@ -1348,7 +1348,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Beschwerden & Vermittlung",
     "footer.demo": "Ein Kredit verpflichtet und muss zurückgezahlt werden.",
     "footer.exemple":
-      "Repräsentatives Beispiel: Privatdarlehen über 1.000 $ auf 18 Monate, fester TANN 10,700 %, TAEG 14,3 %, 18 Raten à 62,06 $, MTIC 1.139,69 $ (Zinsen 117,01 $, Stempelsteuer 5,08 $, Gebühren 17,60 $). Ein Kredit verpflichtet und muss zurückgezahlt werden. Angebot vorbehaltlich Prüfung und Annahme.",
+      "Repräsentatives Beispiel: Privatdarlehen über 1.000 $ auf 18 Monate, fester TANN 4 %, TAEG 7,6 %, 18 Raten à 58,96 $, MTIC 1.081,69 $ (Zinsen 61,24 $, Stempelsteuer 2,85 $, Gebühren 17,60 $). Ein Kredit verpflichtet und muss zurückgezahlt werden. Angebot vorbehaltlich Prüfung und Annahme.",
   },
 
   nl: {
@@ -1681,7 +1681,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Klachten & bemiddeling",
     "footer.demo": "Een krediet verbindt u en moet worden terugbetaald.",
     "footer.exemple":
-      "Representatief voorbeeld: persoonlijke lening van 1 000 $ op 18 maanden, vaste TANN 10,700 %, TAEG 14,3 %, 18 maandlasten van 62,06 $, MTIC 1 139,69 $ (interesten 117,01 $, zegelrechten 5,08 $, kosten 17,60 $). Een krediet verbindt u en moet worden terugbetaald. Aanbod onder voorbehoud van onderzoek en aanvaarding.",
+      "Representatief voorbeeld: persoonlijke lening van 1 000 $ op 18 maanden, vaste TANN 4 %, TAEG 7,6 %, 18 maandlasten van 58,96 $, MTIC 1 081,69 $ (interesten 61,24 $, zegelrechten 2,85 $, kosten 17,60 $). Een krediet verbindt u en moet worden terugbetaald. Aanbod onder voorbehoud van onderzoek en aanvaarding.",
   },
 
   pt: {
@@ -2015,7 +2015,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reclamações e mediação",
     "footer.demo": "Um crédito obriga-o e deve ser reembolsado.",
     "footer.exemple":
-      "Exemplo representativo: empréstimo pessoal de 1 000 $ a 18 meses, TANN fixo 10,700 %, TAEG 14,3 %, 18 mensalidades de 62,06 $, MTIC 1 139,69 $ (juros 117,01 $, imposto de selo 5,08 $, comissões 17,60 $). Um crédito obriga-o e deve ser reembolsado. Oferta sujeita a análise e aceitação.",
+      "Exemplo representativo: empréstimo pessoal de 1 000 $ a 18 meses, TANN fixo 4 %, TAEG 7,6 %, 18 mensalidades de 58,96 $, MTIC 1 081,69 $ (juros 61,24 $, imposto de selo 2,85 $, comissões 17,60 $). Um crédito obriga-o e deve ser reembolsado. Oferta sujeita a análise e aceitação.",
   },
 
   it: {
@@ -2349,7 +2349,7 @@ const content: Record<Lang, Record<string, string>> = {
     "footer.legalClaims": "Reclami e mediazione",
     "footer.demo": "Un credito ti impegna e deve essere rimborsato.",
     "footer.exemple":
-      "Esempio rappresentativo: prestito personale di 1 000 $ su 18 mesi, TANN fisso 10,700 %, TAEG 14,3 %, 18 rate da 62,06 $, MTIC 1 139,69 $ (interessi 117,01 $, imposta di bollo 5,08 $, spese 17,60 $). Un credito ti impegna e deve essere rimborsato. Offerta soggetta a valutazione e accettazione.",
+      "Esempio rappresentativo: prestito personale di 1 000 $ su 18 mesi, TANN fisso 4 %, TAEG 7,6 %, 18 rate da 58,96 $, MTIC 1 081,69 $ (interessi 61,24 $, imposta di bollo 2,85 $, spese 17,60 $). Un credito ti impegna e deve essere rimborsato. Offerta soggetta a valutazione e accettazione.",
   },
 };
 

@@ -34,7 +34,6 @@ interface ApplicationEmailData {
   income: number;
   charges: number;
   housing: string;
-  iban?: string;
   consent: boolean;
   marketing: boolean;
   documents: { kind: string; name: string }[];
@@ -180,7 +179,6 @@ Ancienneté : ${data.seniority}
 Revenu net mensuel : ${formatCurrency(data.income)}
 Charges mensuelles : ${formatCurrency(data.charges)}
 Logement : ${housingLabel}
-IBAN : ${data.iban || "Non fourni"}
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PIÈCES JOINTES
@@ -255,7 +253,6 @@ Marketing : ${data.marketing ? "Accepté" : "Refusé"}
       <div class="row"><span class="label">Revenu net</span><span class="value">${formatCurrency(data.income)}</span></div>
       <div class="row"><span class="label">Charges</span><span class="value">${formatCurrency(data.charges)}</span></div>
       <div class="row"><span class="label">Logement</span><span class="value">${housingLabel}</span></div>
-      <div class="row"><span class="label">IBAN</span><span class="value">${data.iban || "Non fourni"}</span></div>
     </div>
 
     <div class="section documents">

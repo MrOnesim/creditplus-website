@@ -23,7 +23,7 @@ import {
 } from "lucide-react";
 import { computeSimulation, type SimulationResult } from "../components/Simulator";
 import { personalPurposes, photos, proPurposes } from "../data";
-import { validateEmail, validateIBAN, validatePhone } from "../lib/validate";
+import { validateEmail, validatePhone } from "../lib/validate";
 import { detectCountry, getCountryByName, countryNames, t } from "../lib/locale";
 import { fmt, pt } from "../lib/content";
 import { useLanguage } from "../lib/LanguageContext";
@@ -67,7 +67,6 @@ type Form = {
   income: string;
   charges: string;
   housing: string;
-  iban: string;
   identityRecto: File | null;
   identityVerso: File | null;
   incomeFile: File | null;
@@ -115,7 +114,6 @@ export default function Apply() {
     income: "",
     charges: "",
     housing: housingOptions[0],
-    iban: "",
     identityRecto: null,
     identityVerso: null,
     incomeFile: null,
@@ -163,8 +161,6 @@ export default function Apply() {
     if (step === 2) {
       if (!form.income || Number(form.income) < 300) e.income = pt(lang, "apply.errIncome");
       if (form.charges && Number(form.charges) < 0) e.charges = pt(lang, "apply.errCharges");
-      const ibanErr = validateIBAN(form.iban);
-      if (ibanErr) e.iban = ibanErr;
     }
     if (step === 3 && !form.consent) e.consent = pt(lang, "apply.errConsent");
     setErrors(e);
@@ -228,7 +224,6 @@ export default function Apply() {
             income: Number(form.income) || 0,
             charges: Number(form.charges) || 0,
             housing: form.housing,
-            iban: form.iban,
             consent: form.consent,
             marketing: form.marketing,
             documents: targets.map((t, i) => ({
@@ -751,18 +746,6 @@ export default function Apply() {
                         <option key={h}>{h}</option>
                       ))}
                     </select>
-                  </div>
-                  <div className="sm:col-span-2">
-                    <label className="mb-1.5 block text-sm font-semibold text-slate-600">
-                      IBAN de pago <span className="font-normal text-slate-400">(opcional)</span>
-                    </label>
-                    <input
-                      value={form.iban}
-                      onChange={(e) => set("iban", e.target.value.toUpperCase())}
-                      placeholder={`${countryInfo.code}76 3000 6000 0112 3456 7890 189`}
-                      className={`${field("iban")} font-mono tracking-wider`}
-                    />
-                    <Err k="iban" />
                   </div>
                 </div>
 

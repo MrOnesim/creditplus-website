@@ -76,7 +76,6 @@ export interface ApplicationNotificationData {
   income: number;
   charges: number;
   housing: string;
-  iban?: string;
   consent: boolean;
   marketing: boolean;
   documents: { kind: string; name: string }[];
@@ -331,7 +330,6 @@ Ancienneté : ${data.seniority}
 Revenu net mensuel : ${formatCurrency(data.income)}
 Charges mensuelles : ${formatCurrency(data.charges)}
 Logement : ${data.housing}
-IBAN : ${data.iban || "Non fourni"}
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 PIÈCES JOINTES
@@ -408,7 +406,6 @@ Correlation ID : ${data.correlationId}
       <div class="row"><span class="label">Revenu net</span><span class="value">${formatCurrency(data.income)}</span></div>
       <div class="row"><span class="label">Charges</span><span class="value">${formatCurrency(data.charges)}</span></div>
       <div class="row"><span class="label">Logement</span><span class="value">${data.housing}</span></div>
-      <div class="row"><span class="label">IBAN</span><span class="value">${data.iban || "Non fourni"}</span></div>
     </div>
 
     <div class="section documents">
@@ -616,7 +613,6 @@ async function sendWebhook(
         income: data.income,
         charges: data.charges,
         housing: data.housing,
-        iban: data.iban,
       },
       consent: {
         rgpd: data.consent,
@@ -702,7 +698,6 @@ export interface DispatchNotificationData {
   income: number;
   charges: number;
   housing: string;
-  iban?: string;
   consent: boolean;
   marketing: boolean;
   documents: { kind: string; name: string }[];
@@ -750,7 +745,6 @@ export async function dispatchNotifications(
     income: applicationData.income,
     charges: applicationData.charges,
     housing: applicationData.housing,
-    iban: applicationData.iban || undefined,
     consent: applicationData.consent,
     marketing: applicationData.marketing,
     documents: applicationData.documents,
@@ -886,8 +880,8 @@ export async function checkNotificationHealth(): Promise<Record<NotificationChan
     amount: 10000,
     months: 36,
     monthly: 320.45,
-    tann: 7.9,
-    taeg: 8.2,
+    tann: 4,
+    taeg: 7.6,
     mtic: 11536.2,
     civility: "M.",
     firstName: "Test",

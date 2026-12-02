@@ -27,7 +27,6 @@ export type ApplicationPayload = {
   income: number;
   charges: number;
   housing: string;
-  iban?: string;
   consent: boolean;
   marketing: boolean;
   documents: { kind: DocKind; key: string; name: string; mime: string; size: number }[];

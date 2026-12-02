@@ -69,14 +69,6 @@ const nf = (n: number, d = 2) =>
   n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
 const euro = (n: number, d = 2) => `${nf(n, d)} $`;
 
-/** Nominal annual rate by product / profile, softened for large amounts. */
-function baseRate(kind: SimulationResult["kind"], profile: SimulationResult["profile"], amount: number) {
-  let r = kind === "personnel" ? (profile === "prestige" ? 8.9 : 10.7) : profile === "prestige" ? 7.9 : 9.5;
-  if (amount >= 25000) r -= 0.5;
-  if (amount >= 50000) r -= 0.4;
-  return r;
-}
-
 export function computeSimulation(
   kind: SimulationResult["kind"],
   profile: SimulationResult["profile"],
@@ -84,7 +76,7 @@ export function computeSimulation(
   amount: number,
   months: number,
 ): SimulationResult {
-  const tann = baseRate(kind, profile, amount);
+  const tann = 4;
   const taeg = tann + 3.6;
   const i = taeg / 100 / 12;
   const monthly = (amount * i) / (1 - Math.pow(1 + i, -months));

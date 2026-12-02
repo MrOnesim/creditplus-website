@@ -29,13 +29,13 @@ export default function InfoPrecontractuelle() {
 
           <section>
             <h2 className="text-lg font-bold text-nova-950">Ejemplo representativo</h2>
-            <p className="mt-3">Préstamo personal de 1 000 $ a TANN fijo 10,700 % a 18 meses:</p>
+            <p className="mt-3">Préstamo personal de 1 000 $ a TANN fijo 4 % a 18 meses:</p>
             <ul className="mt-3 list-disc space-y-1 pl-5">
-              <li>TAEG fijo: 14,3 %</li>
-              <li>18 cuotas de 62,06 $</li>
-              <li>Importe total adeudado (MTIC): 1 139,69 $</li>
-              <li>Intereses: 117,01 $</li>
-              <li>Impuestos de timbre: 6,08 $</li>
+              <li>TAEG fijo: 7,6 %</li>
+              <li>18 cuotas de 58,96 $</li>
+              <li>Importe total adeudado (MTIC): 1 081,69 $</li>
+              <li>Intereses: 61,24 $</li>
+              <li>Impuestos de timbre: 2,85 $</li>
               <li>Gastos de estudio: 17,60 $</li>
             </ul>
             <p className="mt-3 font-medium text-nova-950">

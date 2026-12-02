@@ -40,7 +40,6 @@ export const applicationSchema = z.object({
   income: z.number().int().min(0),
   charges: z.number().int().min(0).default(0),
   housing: z.string().min(1).max(40),
-  iban: z.string().max(40).optional().or(z.literal("")),
   consent: z.literal(true),
   marketing: z.boolean(),
   documents: z

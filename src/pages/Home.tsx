@@ -80,7 +80,7 @@ export default function Home() {
             "@type": "LoanOrCredit",
             amount: { "@type": "MonetaryAmount", minValue: 3000, maxValue: 95000, currency: "USD" },
             loanTerm: { "@type": "Duration", minValue: "P18M", maxValue: "P84M" },
-            interestRate: { "@type": "QuantitativeValue", minValue: 7.9, maxValue: 14.5, unitText: "PERCENT" },
+            interestRate: { "@type": "QuantitativeValue", minValue: 4, maxValue: 4, unitText: "PERCENT" },
           },
         })}</script>
       </Helmet>

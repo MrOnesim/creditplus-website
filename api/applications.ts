@@ -34,8 +34,8 @@ const INSERT_APPLICATION = `
   INSERT INTO applications
     (ref_number, kind, profile, purpose, amount, months, monthly, tann, taeg, mtic,
      civility, first_name, last_name, email, phone, birth, country, city,
-     employment, seniority, income, charges, housing, iban, consent, marketing)
-  VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20,$21,$22,$23,$24,$25,$26)
+     employment, seniority, income, charges, housing, consent, marketing)
+  VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10,$11,$12,$13,$14,$15,$16,$17,$18,$19,$20,$21,$22,$23,$24,$25)
   RETURNING id, ref_number`;
 
 function values(a: ApplicationInput) {
@@ -62,7 +62,6 @@ function values(a: ApplicationInput) {
     a.income,
     a.charges,
     a.housing,
-    a.iban || null,
     a.consent,
     a.marketing,
   ] as const;
@@ -144,7 +143,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
       income: a.income,
       charges: a.charges,
       housing: a.housing,
-      iban: a.iban,
       consent: a.consent,
       marketing: a.marketing,
       refNumber: ref,

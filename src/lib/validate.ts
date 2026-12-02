@@ -16,28 +16,6 @@ export function validatePhone(v: string): string | null {
   return null;
 }
 
-export function validateIBAN(v: string): string | null {
-  if (!v.trim()) return null;
-  const clean = v.replace(/\s/g, "").toUpperCase();
-  if (clean.length < 15 || clean.length > 34) return "IBAN: 15 a 34 caracteres";
-  if (!/^[A-Z]{2}\d/.test(clean)) return "IBAN debe comenzar con 2 letras seguidas de digitos";
-  // IBAN checksum: move first 4 chars to end, convert letters to numbers, mod 97
-  const rearranged = clean.slice(4) + clean.slice(0, 4);
-  const numeric = rearranged
-    .split("")
-    .map((c) => (/[A-Z]/.test(c) ? (c.charCodeAt(0) - 55).toString() : c))
-    .join("");
-  if (numeric.length > 100) {
-    // BigInt mod 97
-    let rem = 0;
-    for (let i = 0; i < numeric.length; i++) {
-      rem = (rem * 10 + Number(numeric[i])) % 97;
-    }
-    if (rem !== 1) return "IBAN inválido (clave de control incorrecta)";
-  }
-  return null;
-}
-
 export function validateSIRET(v: string): string | null {
   if (!v.trim()) return null;
   const clean = v.replace(/\s/g, "");
