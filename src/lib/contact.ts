@@ -17,6 +17,6 @@ export function whatsappUrl(text?: string) {
 }
 
 export const WHATSAPP_GREETING =
-  "Hola, me gustaría información sobre un préstamo CreditPlus. No enviaré documentos de identidad por este chat.";
+  "Hola, me gustaría información sobre un préstamo CreditoPlus. No enviaré documentos de identidad por este chat.";
 
 export const telHref = `tel:${PHONE_E164}`;

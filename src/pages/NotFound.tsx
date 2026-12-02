@@ -5,9 +5,9 @@ export default function NotFound() {
   return (
     <main className="flex min-h-[calc(100vh-10rem)] items-center justify-center px-5 pt-28 pb-20 sm:px-8">
       <Helmet>
-        <title>Page introuvable · CreditPlus</title>
+        <title>Page introuvable · CreditoPlus</title>
         <meta name="description" content="La page que vous recherchez n'existe pas." />
-        <meta property="og:title" content="Page introuvable · CreditPlus" />
+        <meta property="og:title" content="Page introuvable · CreditoPlus" />
         <meta property="og:description" content="La page que vous recherchez n'existe pas." />
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://creditplus.example" />

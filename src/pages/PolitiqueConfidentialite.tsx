@@ -6,10 +6,10 @@ export default function PolitiqueConfidentialite() {
   return (
     <main className="px-5 pt-28 pb-20 sm:px-8">
       <Helmet>
-        <title>Política de privacidad · CreditPlus</title>
+        <title>Política de privacidad · CreditoPlus</title>
         <meta
           name="description"
-          content="Política de privacidad de CreditPlus: datos tratados, finalidades, plazos y derechos RGPD / AEPD."
+          content="Política de privacidad de CreditoPlus: datos tratados, finalidades, plazos y derechos RGPD / AEPD."
         />
         <meta property="og:locale" content="es_ES" />
       </Helmet>
@@ -23,7 +23,7 @@ export default function PolitiqueConfidentialite() {
           <section>
             <h2 className="text-lg font-bold text-nova-950">Responsable</h2>
             <p className="mt-3">
-              CreditPlus, {ADDRESS}. Contacto: {EMAIL}. Privacidad: {DPO_EMAIL}.
+              CreditoPlus, {ADDRESS}. Contacto: {EMAIL}. Privacidad: {DPO_EMAIL}.
             </p>
           </section>
 

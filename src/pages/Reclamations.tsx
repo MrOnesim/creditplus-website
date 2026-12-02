@@ -6,8 +6,8 @@ export default function Reclamations() {
   return (
     <main className="px-5 pt-28 pb-20 sm:px-8">
       <Helmet>
-        <title>Reclamaciones · CreditPlus</title>
-        <meta name="description" content="Cómo reclamar ante CreditPlus y acceder a mediación de consumo." />
+        <title>Reclamaciones · CreditoPlus</title>
+        <meta name="description" content="Cómo reclamar ante CreditoPlus y acceder a mediación de consumo." />
         <meta property="og:locale" content="es_ES" />
       </Helmet>
       <div className="mx-auto w-full max-w-3xl">
@@ -23,7 +23,7 @@ export default function Reclamations() {
               Escriba a {CLAIMS_EMAIL} o por WhatsApp/teléfono {PHONE_DISPLAY} (horario lun–sáb, 9:00–19:00).
             </p>
             <div className="mt-4 rounded-2xl bg-slate-50 p-5">
-              <p className="font-semibold text-nova-950">Servicio de reclamaciones — CreditPlus</p>
+              <p className="font-semibold text-nova-950">Servicio de reclamaciones — CreditoPlus</p>
               <p className="mt-1">{ADDRESS}</p>
             </div>
           </section>

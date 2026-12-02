@@ -10,8 +10,8 @@ export default function GestionCookies() {
   return (
     <main className="px-5 pt-28 pb-20 sm:px-8">
       <Helmet>
-        <title>Gestión de cookies · CreditPlus</title>
-        <meta name="description" content="Preferencias de cookies en CreditPlus." />
+        <title>Gestión de cookies · CreditoPlus</title>
+        <meta name="description" content="Preferencias de cookies en CreditoPlus." />
         <meta property="og:locale" content="es_ES" />
       </Helmet>
       <div className="mx-auto w-full max-w-3xl">

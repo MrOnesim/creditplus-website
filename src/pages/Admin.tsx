@@ -616,7 +616,7 @@ function ApplicationDrawer({
 
           <div className="flex items-center gap-2">
             <a
-              href={`mailto:${app.email}?subject=${encodeURIComponent(`CreditPlus — Votre dossier ${app.refNumber}`)}`}
+              href={`mailto:${app.email}?subject=${encodeURIComponent(`CreditoPlus — Votre dossier ${app.refNumber}`)}`}
               className="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 hover:bg-slate-50"
             >
               <Mail className="h-3.5 w-3.5 text-nova-600" /> Email
@@ -1004,7 +1004,7 @@ export default function Admin() {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-slate-50 px-5 py-12">
         <Helmet>
-          <title>Connexion Admin · CreditPlus</title>
+          <title>Connexion Admin · CreditoPlus</title>
           <meta name="robots" content="noindex, nofollow" />
         </Helmet>
 
@@ -1013,7 +1013,7 @@ export default function Admin() {
             <div className="flex items-center gap-3">
               <img
                 src="images/creditplus-logo.webp"
-                alt="CreditPlus"
+                alt="CreditoPlus"
                 className="h-10 w-10 rounded-xl bg-white/10 object-contain p-1"
               />
               <div>
@@ -1096,7 +1096,7 @@ export default function Admin() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-800">
       <Helmet>
-        <title>Espace Admin · CreditPlus</title>
+        <title>Espace Admin · CreditoPlus</title>
         <meta name="robots" content="noindex, nofollow" />
       </Helmet>
 
@@ -1106,7 +1106,7 @@ export default function Admin() {
             <a href="index.html" className="flex items-center gap-2.5">
               <img
                 src="images/creditplus-logo.webp"
-                alt="CreditPlus"
+                alt="CreditoPlus"
                 className="h-9 w-9 rounded-xl object-contain"
               />
               <span className="text-lg font-extrabold tracking-tight text-nova-950">

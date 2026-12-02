@@ -301,7 +301,7 @@ export default function Apply() {
     return (
       <main className="bg-slate-50 px-5 pt-28 pb-24 sm:px-8">
         <Helmet>
-          <title>{pt(lang, "apply.analyzingTitle")} · CreditPlus</title>
+          <title>{pt(lang, "apply.analyzingTitle")} · CreditoPlus</title>
           <meta name="description" content={pt(lang, "apply.analyzingText")} />
           <meta property="og:title" content={pt(lang, "apply.analyzingTitle")} />
           <meta property="og:description" content={pt(lang, "apply.analyzingText")} />
@@ -337,7 +337,7 @@ export default function Apply() {
     return (
       <main className="bg-slate-50 px-5 pt-28 pb-24 sm:px-8">
         <Helmet>
-          <title>{pt(lang, "apply.sentTitle")} · CreditPlus</title>
+          <title>{pt(lang, "apply.sentTitle")} · CreditoPlus</title>
           <meta name="description" content={pt(lang, "apply.sentText").replace("{0}", "").replace("{1}", "").replace("{2}", "")} />
           <meta property="og:title" content={pt(lang, "apply.sentTitle")} />
           <meta property="og:description" content={pt(lang, "apply.sentText").replace("{0}", "").replace("{1}", "").replace("{2}", "")} />
@@ -417,9 +417,9 @@ export default function Apply() {
   return (
     <main className="bg-slate-50 px-5 pt-28 pb-24 sm:px-8">
         <Helmet>
-          <title>Demande de prêt · CreditPlus</title>
+          <title>Demande de prêt · CreditoPlus</title>
           <meta name="description" content="Complétez votre demande de prêt personnel ou professionnel en 4 étapes." />
-          <meta property="og:title" content="Demande de prêt · CreditPlus" />
+          <meta property="og:title" content="Demande de prêt · CreditoPlus" />
           <meta property="og:description" content="Formulaire de demande de prêt en ligne : 4 étapes guidées, sans engagement." />
           <meta property="og:type" content="website" />
           <meta property="og:url" content="https://creditplus.example/demande" />
@@ -872,7 +872,7 @@ export default function Apply() {
                       className="mt-0.5 h-5 w-5 accent-nova-600"
                     />
                     <span className="text-sm text-slate-600">
-                      J'accepte la politique de confidentialité et autorise CreditPlus ainsi que ses partenaires
+                      J'accepte la politique de confidentialité et autorise CreditoPlus ainsi que ses partenaires
                       bancaires agréés à étudier ma demande.
                     </span>
                   </label>

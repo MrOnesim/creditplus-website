@@ -5,10 +5,10 @@ export default function InfoPrecontractuelle() {
   return (
     <main className="px-5 pt-28 pb-20 sm:px-8">
       <Helmet>
-        <title>Información precontractual · CreditPlus</title>
+        <title>Información precontractual · CreditoPlus</title>
         <meta
           name="description"
-          content="Información precontractual europea normalizada para créditos al consumo CreditPlus."
+          content="Información precontractual europea normalizada para créditos al consumo CreditoPlus."
         />
         <meta property="og:locale" content="es_ES" />
       </Helmet>

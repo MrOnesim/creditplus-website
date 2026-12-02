@@ -16,7 +16,7 @@ export function Logo({ light = false }: { light?: boolean }) {
     <a href="index.html" className="flex items-center gap-2.5">
       <img
         src="images/creditplus-logo.webp"
-        alt="CreditPlus"
+        alt="CreditoPlus"
         className="h-10 w-10 shrink-0 rounded-xl object-contain"
       />
       <span className={`text-lg font-extrabold tracking-tight ${light ? "text-white" : "text-nova-950"}`}>

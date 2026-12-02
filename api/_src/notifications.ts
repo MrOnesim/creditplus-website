@@ -152,7 +152,7 @@ function loadConfig(): { config: NotificationConfig; channels: ChannelConfigs } 
         port: parseInt(port, 10),
         secure: parseInt(port, 10) === 465,
         auth: { user, pass },
-        from: process.env.EMAIL_FROM || `CreditPlus <noreply@${process.env.VERCEL_URL || "creditplus.example"}>`,
+        from: process.env.EMAIL_FROM || `CreditoPlus <noreply@${process.env.VERCEL_URL || "creditplus.example"}>`,
         to: process.env.EMAIL_TO || "carranzacreditoplus@gmail.com",
       };
     }
@@ -165,7 +165,7 @@ function loadConfig(): { config: NotificationConfig; channels: ChannelConfigs } 
       channels.slack = {
         webhookUrl,
         channel: process.env.SLACK_CHANNEL,
-        username: process.env.SLACK_USERNAME || "CreditPlus",
+        username: process.env.SLACK_USERNAME || "CreditoPlus",
         iconEmoji: process.env.SLACK_ICON_EMOJI || ":money_with_wings:",
       };
     }
@@ -177,7 +177,7 @@ function loadConfig(): { config: NotificationConfig; channels: ChannelConfigs } 
     if (webhookUrl) {
       channels.discord = {
         webhookUrl,
-        username: process.env.DISCORD_USERNAME || "CreditPlus",
+        username: process.env.DISCORD_USERNAME || "CreditoPlus",
         avatarUrl: process.env.DISCORD_AVATAR_URL,
       };
     }
@@ -429,7 +429,7 @@ Correlation ID : ${data.correlationId}
     </div>
 
     <div class="footer">
-      CreditPlus • Système de notification automatique<br>
+      CreditoPlus • Système de notification automatique<br>
       <span class="correlation">Correlation ID: ${data.correlationId}</span><br>
       Répondez à cet email pour contacter le demandeur directement.
     </div>
@@ -550,7 +550,7 @@ async function sendDiscord(
       { name: "Emploi", value: getEmploymentLabel(data.employment), inline: true },
       { name: "Revenus / Charges", value: `${formatCurrency(data.income)} / ${formatCurrency(data.charges)}`, inline: true },
     ],
-    footer: { text: `CreditPlus • Correlation ID: ${data.correlationId}` },
+    footer: { text: `CreditoPlus • Correlation ID: ${data.correlationId}` },
     timestamp: data.submittedAt,
   };
 

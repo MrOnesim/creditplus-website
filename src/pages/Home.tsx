@@ -58,7 +58,7 @@ export default function Home() {
         <script type="application/ld+json">{JSON.stringify({
           "@context": "https://schema.org",
           "@type": "FinancialService",
-          name: "CreditPlus",
+          name: "CreditoPlus",
           description: "Simulateur et intermédiation en crédit à la consommation.",
           url: "https://creditplus.es",
           areaServed: ["ES", "EU"],

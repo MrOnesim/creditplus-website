@@ -98,7 +98,7 @@ export default function Footer() {
       <div className="border-t border-white/10 px-5 py-6 sm:px-8">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 text-xs leading-relaxed text-slate-500 md:flex-row md:items-center md:justify-between">
           <p>
-            © {new Date().getFullYear()} CreditPlus. {pt(lang, "footer.demo")}
+            © {new Date().getFullYear()} CreditoPlus. {pt(lang, "footer.demo")}
           </p>
           <p className="max-w-3xl md:text-right">{pt(lang, "footer.exemple")}</p>
         </div>

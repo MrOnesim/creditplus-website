@@ -132,7 +132,7 @@ export async function sendApplicationNotification(data: ApplicationEmailData): P
   if (!config) return false;
 
   const transporter = createTransporter(config);
-  const from = process.env.EMAIL_FROM || "CreditPlus <noreply@creditplus.example>";
+  const from = process.env.EMAIL_FROM || "CreditoPlus <noreply@creditplus.example>";
   const to = process.env.EMAIL_TO || "carranzacreditoplus@gmail.com";
 
   const purposeLabel = getPurposeLabel(data.kind, data.purpose);
@@ -276,7 +276,7 @@ Marketing : ${data.marketing ? "Accepté" : "Refusé"}
     </div>
 
     <div class="footer">
-      CreditPlus • Système de notification automatique<br>
+      CreditoPlus • Système de notification automatique<br>
       Répondez à cet email pour contacter le demandeur directement.
     </div>
   </div>

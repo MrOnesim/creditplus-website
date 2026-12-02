@@ -4,7 +4,7 @@ import type { Lang } from "./locale";
 const content: Record<Lang, Record<string, string>> = {
   fr: {
     /* Home */
-    "home.title": "CreditPlus · Simulateur de prêt personnel en ligne",
+    "home.title": "CreditoPlus · Simulateur de prêt personnel en ligne",
     "home.metaDesc":
       "Simulateur de prêt personnel en ligne : de 1 000 $ à 95 000 $ à taux fixe. Réponse sous 1 jour ouvré. Simulation indicative, sans engagement, conçue pour l’Espagne et la zone euro.",
     "home.ogDesc":
@@ -120,7 +120,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Recevez le détail de cette simulation dans votre boîte mail.",
 
     /* How it works */
-    "how.title": "Comment ça marche · CreditPlus",
+    "how.title": "Comment ça marche · CreditoPlus",
     "how.metaDesc":
       "Découvrez les 4 étapes : simulation, demande, étude, signature. Réponse sous 1 jour ouvré.",
     "how.ogDesc": "Simulation, demande, accord, signature. Obtenez votre prêt en 4 étapes simples.",
@@ -131,7 +131,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "Prêt à passer à l'action ?",
     "how.ctaText": "Complétez votre demande en quelques minutes. Réponse sous 1 jour ouvré.",
     "how.ctaButton": "Demander mon prêt",
-    "how.trustTitle": "Pourquoi choisir CreditPlus ?",
+    "how.trustTitle": "Pourquoi choisir CreditoPlus ?",
     "how.trust1Title": "Taux fixe garanti",
     "how.trust1Text": "Le taux annoncé est le taux appliqué. Aucune surprise pendant toute la durée du prêt.",
     "how.trust2Title": "Sans caution",
@@ -140,7 +140,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Validez votre contrat à distance via une signature certifiée eIDAS, partout en Europe.",
 
     /* Reviews */
-    "rev.title": "Avis clients · CreditPlus",
+    "rev.title": "Avis clients · CreditoPlus",
     "rev.metaDesc":
       "Exemples de projets financés. Chaque dossier est étudié individuellement.",
     "rev.ogDesc": "Exemples de projets. Simulation gratuite, sans engagement.",
@@ -157,11 +157,11 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Faire ma demande",
 
     /* FAQ */
-    "faq.title": "FAQ · CreditPlus",
+    "faq.title": "FAQ · CreditoPlus",
     "faq.metaDesc":
-      "Questions fréquentes sur le prêt personnel et professionnel CreditPlus : taux, durée, justificatifs, remboursement anticipé.",
+      "Questions fréquentes sur le prêt personnel et professionnel CreditoPlus : taux, durée, justificatifs, remboursement anticipé.",
     "faq.ogDesc":
-      "Trouvez les réponses à vos questions sur le prêt CreditPlus : taux, durée, justificatifs, remboursement.",
+      "Trouvez les réponses à vos questions sur le prêt CreditoPlus : taux, durée, justificatifs, remboursement.",
     "faq.eyebrow": "FAQ",
     "faq.h1": "Questions fréquentes",
     "faq.heroText": "Tout ce que vous devez savoir avant de faire votre demande. Une autre question ? Écrivez-nous.",
@@ -172,7 +172,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Téléphone :",
     "faq.email": "Email :",
     "faq.contactButton": "Demander mon prêt",
-    "faq.alt": "Service client CreditPlus",
+    "faq.alt": "Service client CreditoPlus",
     "cookie.text": "Nous utilisons uniquement des cookies nécessaires au fonctionnement du site, plus des cookies d’audience si vous acceptez.",
     "cookie.more": "En savoir plus",
     "cookie.refuse": "Refuser",
@@ -249,7 +249,7 @@ const content: Record<Lang, Record<string, string>> = {
       "Contactez votre conseiller avant l'échéance. Report d'une mensualité, modulation ou allongement de la durée : plusieurs aménagements existent pour éviter tout incident.",
     q7: "Qui octroie les crédits ?",
     a7:
-      "Les crédits sont octroyés par l'État du Salvador. CreditPlus agit comme intermédiaire et gère votre demande, mais la décision et le déboursement relèvent de l'État.",
+      "Les crédits sont octroyés par l'État du Salvador. CreditoPlus agit comme intermédiaire et gère votre demande, mais la décision et le déboursement relèvent de l'État.",
     /* data — purposes */
     "pp.travaux": "Travaux & rénovation",
     "pp.auto": "Voiture / moto",
@@ -324,7 +324,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errIncome": "Revenu net mensuel requis (min. 300 $)",
     "apply.errCharges": "Montant invalide",
     "apply.errConsent": "Vous devez accepter la politique de confidentialité",
-    "apply.altAdvisorSide": "Conseillère CreditPlus",
+    "apply.altAdvisorSide": "Conseillère CreditoPlus",
     "apply.altSigned": "Demande de prêt confirmée",
 
     /* Footer */
@@ -350,7 +350,7 @@ const content: Record<Lang, Record<string, string>> = {
 
   es: {
     /* Home */
-    "home.title": "CreditPlus · Simulador de préstamo personal en línea",
+    "home.title": "CreditoPlus · Simulador de préstamo personal en línea",
     "home.metaDesc":
       "Simulador de préstamo personal en línea: de 3 000 $ a 95 000 $ a tipo fijo. Crédito en 24 horas. Simulación orientativa, sin compromiso, pensada para El Salvador.",
     "home.ogDesc":
@@ -466,7 +466,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Recibe el detalle de esta simulación en tu correo.",
 
     /* How it works */
-    "how.title": "Cómo funciona · CreditPlus",
+    "how.title": "Cómo funciona · CreditoPlus",
     "how.metaDesc":
       "Descubre los 4 pasos: simulación, solicitud, estudio y firma. Respuesta en 1 día hábil.",
     "how.ogDesc": "Simulación, solicitud, acuerdo, firma. Obtén tu préstamo en 4 pasos sencillos.",
@@ -477,7 +477,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "¿Listo para pasar a la acción?",
     "how.ctaText": "Completa tu solicitud en unos minutos. Respuesta en 1 día hábil.",
     "how.ctaButton": "Solicitar mi préstamo",
-    "how.trustTitle": "¿Por qué elegir CreditPlus?",
+    "how.trustTitle": "¿Por qué elegir CreditoPlus?",
     "how.trust1Title": "Tipo fijo garantizado",
     "how.trust1Text": "El tipo anunciado es el tipo aplicado. Sin sorpresas durante toda la vida del préstamo.",
     "how.trust2Title": "Sin aval",
@@ -486,7 +486,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Valida tu contrato a distancia con una firma certificada eIDAS, en toda Europa.",
 
     /* Reviews */
-    "rev.title": "Opiniones de clientes · CreditPlus",
+    "rev.title": "Opiniones de clientes · CreditoPlus",
     "rev.metaDesc":
       "Ejemplos de proyectos. Cada expediente se estudia de forma individual.",
     "rev.ogDesc": "Ejemplos de proyectos. Simulación gratuita, sin compromiso.",
@@ -503,11 +503,11 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Hacer mi solicitud",
 
     /* FAQ */
-    "faq.title": "Preguntas frecuentes · CreditPlus",
+    "faq.title": "Preguntas frecuentes · CreditoPlus",
     "faq.metaDesc":
-      "Preguntas frecuentes sobre el préstamo personal y profesional CreditPlus: tipo, plazo, justificantes y amortización anticipada.",
+      "Preguntas frecuentes sobre el préstamo personal y profesional CreditoPlus: tipo, plazo, justificantes y amortización anticipada.",
     "faq.ogDesc":
-      "Encuentra las respuestas a tus preguntas sobre el préstamo CreditPlus: tipo, plazo, justificantes y reembolso.",
+      "Encuentra las respuestas a tus preguntas sobre el préstamo CreditoPlus: tipo, plazo, justificantes y reembolso.",
     "faq.eyebrow": "Preguntas frecuentes",
     "faq.h1": "Preguntas frecuentes",
     "faq.heroText":
@@ -519,7 +519,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Teléfono:",
     "faq.email": "Correo:",
     "faq.contactButton": "Solicitar mi préstamo",
-    "faq.alt": "Servicio de atención al cliente de CreditPlus",
+    "faq.alt": "Servicio de atención al cliente de CreditoPlus",
 
     /* data — features */
     "f1.title": "Respuesta en 1 día hábil",
@@ -586,7 +586,7 @@ const content: Record<Lang, Record<string, string>> = {
       "Contacta con tu asesor antes del vencimiento. Aplazamiento de una cuota, modulación o ampliación del plazo: existen varias opciones para evitar cualquier incidencia.",
     q7: "¿Quién otorga los créditos?",
     a7:
-      "Los créditos son otorgados por el Estado de El Salvador. CreditPlus actúa como intermediario y gestiona tu solicitud, pero la concesión y el desembolso son responsabilidad del Estado.",
+      "Los créditos son otorgados por el Estado de El Salvador. CreditoPlus actúa como intermediario y gestiona tu solicitud, pero la concesión y el desembolso son responsabilidad del Estado.",
     /* data — purposes */
     "pp.travaux": "Obras y reformas",
     "pp.auto": "Coche / moto",
@@ -661,7 +661,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errIncome": "Ingreso neto mensual requerido (mín. 300 $)",
     "apply.errCharges": "Importe no válido",
     "apply.errConsent": "Debe aceptar la política de privacidad",
-    "apply.altAdvisorSide": "Asesora de CreditPlus",
+    "apply.altAdvisorSide": "Asesora de CreditoPlus",
     "apply.altSigned": "Solicitud de préstamo confirmada",
 
     /* Footer */
@@ -687,7 +687,7 @@ const content: Record<Lang, Record<string, string>> = {
 
   sk: {
     /* Home */
-    "home.title": "CreditPlus · Online simulátor osobnej pôžičky",
+    "home.title": "CreditoPlus · Online simulátor osobnej pôžičky",
     "home.metaDesc":
       "Online simulátor osobnej pôžičky: od 1 000 $ do 95 000 $ s pevnou úrokovou sadzbou. Odpoveď do 1 pracovného dňa, bezpečné, transparentné a určené pre eurozónu.",
     "home.ogDesc":
@@ -802,9 +802,9 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Dostanete detail tejto simulácie do svojej e-mailovej schránky.",
 
     /* How it works */
-    "how.title": "Ako to funguje · CreditPlus",
+    "how.title": "Ako to funguje · CreditoPlus",
     "how.metaDesc":
-      "Zistite, ako v 4 krokoch získate pôžičku CreditPlus: simulácia, žiadosť, súhlas, podpis. Odpoveď do 1 pracovného dňa.",
+      "Zistite, ako v 4 krokoch získate pôžičku CreditoPlus: simulácia, žiadosť, súhlas, podpis. Odpoveď do 1 pracovného dňa.",
     "how.ogDesc": "Simulácia, žiadosť, súhlas, podpis. Získajte pôžičku v 4 jednoduchých krokoch.",
     "how.eyebrow": "Proces",
     "how.h1": "Ako to funguje",
@@ -813,7 +813,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "Ste pripravení konať?",
     "how.ctaText": "Vyplňte žiadosť za 4 minúty a odpoveď dostanete do 1 pracovného dňa.",
     "how.ctaButton": "Požiadať o pôžičku",
-    "how.trustTitle": "Prečo si vybrať CreditPlus?",
+    "how.trustTitle": "Prečo si vybrať CreditoPlus?",
     "how.trust1Title": "Garantovaná pevná sadzba",
     "how.trust1Text": "Oznámená sadzba je sadzba, ktorá sa uplatní. Žiadne prekvapenia po celú dobu pôžičky.",
     "how.trust2Title": "Bez ručiteľa",
@@ -822,7 +822,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Potvrďte zmluvu na diaľku certifikovaným podpisom eIDAS, kdekoľvek v Európe.",
 
     /* Reviews */
-    "rev.title": "Recenzie zákazníkov · CreditPlus",
+    "rev.title": "Recenzie zákazníkov · CreditoPlus",
     "rev.metaDesc":
       "Prečítajte si recenzie našich klientov: Camille, Yanis, Sofia a tisíce ďalších nám dôverujú. Príklady projektov.",
     "rev.ogDesc": "— financovaných žiadostí. Príklady projektov. Prečítajte si recenzie našich klientov.",
@@ -839,11 +839,11 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Podajte žiadosť",
 
     /* FAQ */
-    "faq.title": "Časté otázky · CreditPlus",
+    "faq.title": "Časté otázky · CreditoPlus",
     "faq.metaDesc":
-      "Časté otázky o osobnej a profesionálnej pôžičke CreditPlus: sadzba, doba, doklady, predčasné splatenie.",
+      "Časté otázky o osobnej a profesionálnej pôžičke CreditoPlus: sadzba, doba, doklady, predčasné splatenie.",
     "faq.ogDesc":
-      "Nájdite odpovede na svoje otázky o pôžičke CreditPlus: sadzba, doba, doklady, splácanie.",
+      "Nájdite odpovede na svoje otázky o pôžičke CreditoPlus: sadzba, doba, doklady, splácanie.",
     "faq.eyebrow": "FAQ",
     "faq.h1": "Časté otázky",
     "faq.heroText": "Všetko, čo potrebujete vedieť pred podaním žiadosti. Máte inú otázku? Napíšte nám.",
@@ -854,7 +854,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Telefón:",
     "faq.email": "E-mail:",
     "faq.contactButton": "Požiadať o pôžičku",
-    "faq.alt": "Zákaznícky servis CreditPlus",
+    "faq.alt": "Zákaznícky servis CreditoPlus",
 
     /* data — features */
     "f1.title": "Odpoveď do 1 pracovného dňa",
@@ -994,7 +994,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errIncome": "Vyžaduje sa čistý mesačný príjem (min. 300 $)",
     "apply.errCharges": "Neplatná suma",
     "apply.errConsent": "Musíte prijať zásady ochrany osobných údajov",
-    "apply.altAdvisorSide": "Poradkyňa CreditPlus",
+    "apply.altAdvisorSide": "Poradkyňa CreditoPlus",
     "apply.altSigned": "Žiadosť o pôžičku potvrdená",
 
     /* Footer */
@@ -1020,7 +1020,7 @@ const content: Record<Lang, Record<string, string>> = {
 
   de: {
     /* Home */
-    "home.title": "CreditPlus · Online-Rechner für Privatdarlehen",
+    "home.title": "CreditoPlus · Online-Rechner für Privatdarlehen",
     "home.metaDesc":
       "Online-Rechner für Privatdarlehen: von 1.000 $ bis 95.000 $ zum Festzins. Antwort innerhalb von 1 Werktag, sicher, transparent und für die Eurozone konzipiert.",
     "home.ogDesc":
@@ -1135,7 +1135,7 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Erhalten Sie die Details dieser Simulation in Ihrem Postfach.",
 
     /* How it works */
-    "how.title": "So funktioniert's · CreditPlus",
+    "how.title": "So funktioniert's · CreditoPlus",
     "how.metaDesc":
       "Erfahren Sie, wie Sie in 4 Schritten einen Prêt-Nova-Kredit erhalten: Simulation, Antrag, Zusage, Unterschrift. Antwort innerhalb von 1 Werktag.",
     "how.ogDesc": "Simulation, Antrag, Zusage, Unterschrift. Holen Sie Ihren Kredit in 4 einfachen Schritten.",
@@ -1146,7 +1146,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "Bereit, aktiv zu werden?",
     "how.ctaText": "Stellen Sie Ihren Antrag in 4 Minuten und erhalten Sie eine Antwort innerhalb von 30 Minuten.",
     "how.ctaButton": "Kredit beantragen",
-    "how.trustTitle": "Warum CreditPlus wählen?",
+    "how.trustTitle": "Warum CreditoPlus wählen?",
     "how.trust1Title": "Garantierter Festzins",
     "how.trust1Text": "Der angekündigte Zinssatz ist der angewendete Zinssatz. Keine Überraschungen während der gesamten Laufzeit.",
     "how.trust2Title": "Ohne Bürge",
@@ -1155,7 +1155,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Bestätigen Sie Ihren Vertrag per zertifizierter eIDAS-Signatur aus ganz Europa.",
 
     /* Reviews */
-    "rev.title": "Kundenbewertungen · CreditPlus",
+    "rev.title": "Kundenbewertungen · CreditoPlus",
     "rev.metaDesc":
       "Lesen Sie die Bewertungen unserer Kunden: Camille, Yanis, Sofia und Tausende andere vertrauen uns. Projektbeispiele.",
     "rev.ogDesc": "— finanzierte Anträge. Projektbeispiele. Lesen Sie die Bewertungen unserer Kunden.",
@@ -1172,7 +1172,7 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Antrag stellen",
 
     /* FAQ */
-    "faq.title": "Häufige Fragen · CreditPlus",
+    "faq.title": "Häufige Fragen · CreditoPlus",
     "faq.metaDesc":
       "Häufige Fragen zum privaten und geschäftlichen Prêt-Nova-Kredit: Zinssatz, Laufzeit, Nachweise, vorzeitige Rückzahlung.",
     "faq.ogDesc":
@@ -1187,7 +1187,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Telefon:",
     "faq.email": "E-Mail:",
     "faq.contactButton": "Kredit beantragen",
-    "faq.alt": "Kundenservice CreditPlus",
+    "faq.alt": "Kundenservice CreditoPlus",
 
     /* data — features */
     "f1.title": "Antwort innerhalb von 1 Werktag",
@@ -1353,7 +1353,7 @@ const content: Record<Lang, Record<string, string>> = {
 
   nl: {
     /* Home */
-    "home.title": "CreditPlus · Online-calculator voor persoonlijke lening",
+    "home.title": "CreditoPlus · Online-calculator voor persoonlijke lening",
     "home.metaDesc":
       "Online-calculator voor een persoonlijke lening: van 1.000 $ tot 95.000 $ tegen vaste rente. Antwoord binnen 1 werkdag, veilig, transparant en ontworpen voor de eurozone.",
     "home.ogDesc":
@@ -1468,9 +1468,9 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Ontvang de details van deze simulatie in uw mailbox.",
 
     /* How it works */
-    "how.title": "Hoe werkt het · CreditPlus",
+    "how.title": "Hoe werkt het · CreditoPlus",
     "how.metaDesc":
-      "Ontdek de 4 stappen om een CreditPlus-lening te verkrijgen: simulatie, aanvraag, akkoord, handtekening. Antwoord binnen 1 werkdag.",
+      "Ontdek de 4 stappen om een CreditoPlus-lening te verkrijgen: simulatie, aanvraag, akkoord, handtekening. Antwoord binnen 1 werkdag.",
     "how.ogDesc": "Simulatie, aanvraag, akkoord, handtekening. Krijg uw lening in 4 eenvoudige stappen.",
     "how.eyebrow": "Proces",
     "how.h1": "Hoe werkt het",
@@ -1479,7 +1479,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "Klaar om in actie te komen?",
     "how.ctaText": "Dien uw aanvraag in 4 minuten in en ontvang binnen 1 werkdag een antwoord.",
     "how.ctaButton": "Mijn lening aanvragen",
-    "how.trustTitle": "Waarom CreditPlus kiezen?",
+    "how.trustTitle": "Waarom CreditoPlus kiezen?",
     "how.trust1Title": "Vaste rente gegarandeerd",
     "how.trust1Text": "De aangekondigde rente is de toegepaste rente. Geen verrassingen tijdens de hele looptijd.",
     "how.trust2Title": "Zonder borg",
@@ -1488,7 +1488,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Bevestig uw contract op afstand met een gecertificeerde eIDAS-handtekening, overal in Europa.",
 
     /* Reviews */
-    "rev.title": "Klantbeoordelingen · CreditPlus",
+    "rev.title": "Klantbeoordelingen · CreditoPlus",
     "rev.metaDesc":
       "Ontdek de beoordelingen van onze klanten: Camille, Yanis, Sofia en duizenden anderen vertrouwen ons. Voorbeelden van projecten.",
     "rev.ogDesc": "— gefinancierde dossiers. Voorbeelden van projecten. Ontdek de beoordelingen van onze klanten.",
@@ -1505,11 +1505,11 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Aanvraag indienen",
 
     /* FAQ */
-    "faq.title": "Veelgestelde vragen · CreditPlus",
+    "faq.title": "Veelgestelde vragen · CreditoPlus",
     "faq.metaDesc":
-      "Veelgestelde vragen over de persoonlijke en professionele CreditPlus-lening: rente, looptijd, bewijsstukken, vervroegde terugbetaling.",
+      "Veelgestelde vragen over de persoonlijke en professionele CreditoPlus-lening: rente, looptijd, bewijsstukken, vervroegde terugbetaling.",
     "faq.ogDesc":
-      "Vind de antwoorden op uw vragen over de CreditPlus-lening: rente, looptijd, bewijsstukken, terugbetaling.",
+      "Vind de antwoorden op uw vragen over de CreditoPlus-lening: rente, looptijd, bewijsstukken, terugbetaling.",
     "faq.eyebrow": "FAQ",
     "faq.h1": "Veelgestelde vragen",
     "faq.heroText": "Alles wat u moet weten vóór uw aanvraag. Een andere vraag? Schrijf ons.",
@@ -1520,7 +1520,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Telefoon:",
     "faq.email": "E-mail:",
     "faq.contactButton": "Mijn lening aanvragen",
-    "faq.alt": "Klantenservice CreditPlus",
+    "faq.alt": "Klantenservice CreditoPlus",
 
     /* data — features */
     "f1.title": "Antwoord binnen 1 werkdag",
@@ -1660,7 +1660,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errIncome": "Netto maandinkomen vereist (min. 300 $)",
     "apply.errCharges": "Ongeldig bedrag",
     "apply.errConsent": "U moet het privacybeleid aanvaarden",
-    "apply.altAdvisorSide": "CreditPlus-adviseuse",
+    "apply.altAdvisorSide": "CreditoPlus-adviseuse",
     "apply.altSigned": "Leningaanvraag bevestigd",
 
     /* Footer */
@@ -1686,7 +1686,7 @@ const content: Record<Lang, Record<string, string>> = {
 
   pt: {
     /* Home */
-    "home.title": "CreditPlus · Simulador de empréstimo pessoal online",
+    "home.title": "CreditoPlus · Simulador de empréstimo pessoal online",
     "home.metaDesc":
       "Simulador de empréstimo pessoal online: de 1 000 $ a 95 000 $ a taxa fixa. Resposta em 1 dia útil, seguro, transparente e pensado para a zona euro.",
     "home.ogDesc":
@@ -1802,9 +1802,9 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Receba o detalhe desta simulação no seu e-mail.",
 
     /* How it works */
-    "how.title": "Como funciona · CreditPlus",
+    "how.title": "Como funciona · CreditoPlus",
     "how.metaDesc":
-      "Descubra os 4 passos para obter um empréstimo CreditPlus: simulação, pedido, acordo, assinatura. Resposta em 1 dia útil.",
+      "Descubra os 4 passos para obter um empréstimo CreditoPlus: simulação, pedido, acordo, assinatura. Resposta em 1 dia útil.",
     "how.ogDesc": "Simulação, pedido, acordo, assinatura. Obtenha o seu empréstimo em 4 passos simples.",
     "how.eyebrow": "Processo",
     "how.h1": "Como funciona",
@@ -1813,7 +1813,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "Pronto para agir?",
     "how.ctaText": "Preencha o seu pedido em 4 minutos e receba uma resposta em 1 dia útil.",
     "how.ctaButton": "Pedir o meu empréstimo",
-    "how.trustTitle": "Porquê escolher a CreditPlus?",
+    "how.trustTitle": "Porquê escolher a CreditoPlus?",
     "how.trust1Title": "Taxa fixa garantida",
     "how.trust1Text": "A taxa anunciada é a taxa aplicada. Sem surpresas durante toda a duração do empréstimo.",
     "how.trust2Title": "Sem fiador",
@@ -1822,7 +1822,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Valide o seu contrato à distância com uma assinatura certificada eIDAS, em toda a Europa.",
 
     /* Reviews */
-    "rev.title": "Opiniões de clientes · CreditPlus",
+    "rev.title": "Opiniões de clientes · CreditoPlus",
     "rev.metaDesc":
       "Descubra as opiniões dos nossos clientes: Camille, Yanis, Sofia e milhares de outros confiam em nós. Exemplos de projetos.",
     "rev.ogDesc": "— processos financiados. Exemplos de projetos. Descubra as opiniões dos nossos clientes.",
@@ -1839,11 +1839,11 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Fazer o meu pedido",
 
     /* FAQ */
-    "faq.title": "Perguntas frequentes · CreditPlus",
+    "faq.title": "Perguntas frequentes · CreditoPlus",
     "faq.metaDesc":
-      "Perguntas frequentes sobre o empréstimo pessoal e profissional CreditPlus: taxa, prazo, comprovativos, reembolso antecipado.",
+      "Perguntas frequentes sobre o empréstimo pessoal e profissional CreditoPlus: taxa, prazo, comprovativos, reembolso antecipado.",
     "faq.ogDesc":
-      "Encontre as respostas às suas perguntas sobre o empréstimo CreditPlus: taxa, prazo, comprovativos, reembolso.",
+      "Encontre as respostas às suas perguntas sobre o empréstimo CreditoPlus: taxa, prazo, comprovativos, reembolso.",
     "faq.eyebrow": "FAQ",
     "faq.h1": "Perguntas frequentes",
     "faq.heroText": "Tudo o que precisa de saber antes de fazer o seu pedido. Outra pergunta? Escreva-nos.",
@@ -1854,7 +1854,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Telefone:",
     "faq.email": "E-mail:",
     "faq.contactButton": "Pedir o meu empréstimo",
-    "faq.alt": "Serviço de apoio ao cliente CreditPlus",
+    "faq.alt": "Serviço de apoio ao cliente CreditoPlus",
 
     /* data — features */
     "f1.title": "Resposta em 1 dia útil",
@@ -1994,7 +1994,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errIncome": "Rendimento líquido mensal obrigatório (mín. 300 $)",
     "apply.errCharges": "Montante inválido",
     "apply.errConsent": "Tem de aceitar a política de privacidade",
-    "apply.altAdvisorSide": "Consultora CreditPlus",
+    "apply.altAdvisorSide": "Consultora CreditoPlus",
     "apply.altSigned": "Pedido de empréstimo confirmado",
 
     /* Footer */
@@ -2020,7 +2020,7 @@ const content: Record<Lang, Record<string, string>> = {
 
   it: {
     /* Home */
-    "home.title": "CreditPlus · Simulatore di prestito personale online",
+    "home.title": "CreditoPlus · Simulatore di prestito personale online",
     "home.metaDesc":
       "Simulatore di prestito personale online: da 1 000 $ a 95 000 $ a tasso fisso. Risposta entro 1 giorno lavorativo, sicuro, trasparente e pensato per la zona euro.",
     "home.ogDesc":
@@ -2136,9 +2136,9 @@ const content: Record<Lang, Record<string, string>> = {
     "sim.saveHint": "Ricevi il dettaglio di questa simulazione nella tua casella di posta.",
 
     /* How it works */
-    "how.title": "Come funziona · CreditPlus",
+    "how.title": "Come funziona · CreditoPlus",
     "how.metaDesc":
-      "Scopri i 4 passaggi per ottenere un prestito CreditPlus: simulazione, richiesta, accordo, firma. Risposta entro 1 giorno lavorativo.",
+      "Scopri i 4 passaggi per ottenere un prestito CreditoPlus: simulazione, richiesta, accordo, firma. Risposta entro 1 giorno lavorativo.",
     "how.ogDesc": "Simulazione, richiesta, accordo, firma. Ottieni il tuo prestito in 4 semplici passaggi.",
     "how.eyebrow": "Processo",
     "how.h1": "Come funziona",
@@ -2147,7 +2147,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.ctaTitle": "Pronto ad agire?",
     "how.ctaText": "Completa la tua richiesta in 4 minuti e ricevi una risposta entro 1 giorno lavorativo.",
     "how.ctaButton": "Richiedi il mio prestito",
-    "how.trustTitle": "Perché scegliere CreditPlus?",
+    "how.trustTitle": "Perché scegliere CreditoPlus?",
     "how.trust1Title": "Tasso fisso garantito",
     "how.trust1Text": "Il tasso annunciato è il tasso applicato. Nessuna sorpresa per tutta la durata del prestito.",
     "how.trust2Title": "Senza garante",
@@ -2156,7 +2156,7 @@ const content: Record<Lang, Record<string, string>> = {
     "how.trust3Text": "Valida il tuo contratto a distanza con una firma certificata eIDAS, ovunque in Europa.",
 
     /* Reviews */
-    "rev.title": "Recensioni dei clienti · CreditPlus",
+    "rev.title": "Recensioni dei clienti · CreditoPlus",
     "rev.metaDesc":
       "Scopri le recensioni dei nostri clienti: Camille, Yanis, Sofia e migliaia di altre persone si fidano di noi. Esempi di progetti.",
     "rev.ogDesc": "— pratiche finanziate. Esempi di progetti. Scopri le recensioni dei nostri clienti.",
@@ -2173,11 +2173,11 @@ const content: Record<Lang, Record<string, string>> = {
     "rev.ctaButton": "Invia la richiesta",
 
     /* FAQ */
-    "faq.title": "Domande frequenti · CreditPlus",
+    "faq.title": "Domande frequenti · CreditoPlus",
     "faq.metaDesc":
-      "Domande frequenti sul prestito personale e professionale CreditPlus: tasso, durata, giustificativi, rimborso anticipato.",
+      "Domande frequenti sul prestito personale e professionale CreditoPlus: tasso, durata, giustificativi, rimborso anticipato.",
     "faq.ogDesc":
-      "Trova le risposte alle tue domande sul prestito CreditPlus: tasso, durata, giustificativi, rimborso.",
+      "Trova le risposte alle tue domande sul prestito CreditoPlus: tasso, durata, giustificativi, rimborso.",
     "faq.eyebrow": "FAQ",
     "faq.h1": "Domande frequenti",
     "faq.heroText": "Tutto quello che devi sapere prima di fare la tua richiesta. Un'altra domanda? Scrivici.",
@@ -2188,7 +2188,7 @@ const content: Record<Lang, Record<string, string>> = {
     "faq.phone": "Telefono:",
     "faq.email": "E-mail:",
     "faq.contactButton": "Richiedi il mio prestito",
-    "faq.alt": "Servizio clienti CreditPlus",
+    "faq.alt": "Servizio clienti CreditoPlus",
 
     /* data — features */
     "f1.title": "Risposta entro 1 giorno lavorativo",
@@ -2328,7 +2328,7 @@ const content: Record<Lang, Record<string, string>> = {
     "apply.errIncome": "Reddito netto mensile richiesto (min. 300 $)",
     "apply.errCharges": "Importo non valido",
     "apply.errConsent": "Devi accettare l'informativa sulla privacy",
-    "apply.altAdvisorSide": "Consulente CreditPlus",
+    "apply.altAdvisorSide": "Consulente CreditoPlus",
     "apply.altSigned": "Richiesta di prestito confermata",
 
     /* Footer */
