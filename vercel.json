@@ -15,7 +15,7 @@
     {
       "source": "/api/(.*)",
       "headers": [
-        { "key": "Access-Control-Allow-Origin", "value": "https://creditplus-blond.vercel.app" },
+        { "key": "Access-Control-Allow-Origin", "value": "https://creditoplusfinance.com" },
         { "key": "Access-Control-Allow-Methods", "value": "GET, POST, PATCH, DELETE, OPTIONS" },
         { "key": "Access-Control-Allow-Headers", "value": "Content-Type, Authorization, X-Correlation-ID" },
         { "key": "X-Content-Type-Options", "value": "nosniff" },
