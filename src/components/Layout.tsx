@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import Header from "./Header";
 import Footer from "./Footer";
 import CookieConsent from "./CookieConsent";
+import WhatsAppFloat from "./WhatsAppFloat";
 import { LanguageProvider } from "../lib/LanguageContext";
 
 export default function Layout({ children }: { children: ReactNode }) {
@@ -11,6 +12,7 @@ export default function Layout({ children }: { children: ReactNode }) {
         <Header />
         {children}
         <Footer />
+        <WhatsAppFloat />
         <CookieConsent />
       </div>
     </LanguageProvider>
